@@ -90,6 +90,17 @@
             margin: 24px 0;
         }
 
+        .image-grid-2col {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        @media (max-width: 640px) {
+            .image-grid-2col {
+                grid-template-columns: 1fr;
+            }
+        }
+
         .image-card {
             background: var(--card-bg);
             border: 1px solid var(--border-color);
@@ -97,6 +108,8 @@
             overflow: hidden;
             box-shadow: var(--shadow);
             transition: transform 0.2s ease;
+            display: flex;
+            flex-direction: column;
         }
 
         .image-card:hover {
@@ -117,6 +130,7 @@
             border-top: 1px solid var(--border-color);
             margin: 0;
             font-style: italic;
+            flex: 1;
         }
 
         /* Budget Table styling */
@@ -259,17 +273,33 @@
         <p class="subtitle">Complete Construction Document &amp; Build Specification</p>
     </header>
 
-    <h2>1. Visual Overview (OpenSCAD Renderings)</h2>
-    <p>Here are the 3D visual renderings exported directly from your OpenSCAD model. Use these as a visual reference during assembly:</p>
+    <h2>1. Visual Overview</h2>
+
+    <h3>Finished Space Renderings (Photorealistic Concept)</h3>
+    <p>Realistic visualizations of the completed built-in installed in the actual mudroom space, matching the dimensions, finishes, and layout below:</p>
+
+    <div class="image-grid image-grid-2col">
+        <div class="image-card">
+            <img src="./mudroom_render_wide.jpg" alt="Photorealistic Wide View of Finished Mudroom">
+            <p class="image-caption">Figure 1: Wide view from the entry walkway showing the U-shaped natural honey birch butcher block bench, North and East under-bench storage bins, and 4-bay forest green locker unit clear of the entry and interior doorways.</p>
+        </div>
+        <div class="image-card">
+            <img src="./mudroom_render_lockers.jpg" alt="Photorealistic Close-up of Forest Green Mudroom Lockers">
+            <p class="image-caption">Figure 2: Detail view of the 90" tall 4-bay dark forest green lockers with soft arched valances, painted beadboard backing, staggered bronze double hooks, craftsman baseboard toe-kick, and charcoal finger-pull bins.</p>
+        </div>
+    </div>
+
+    <h3>OpenSCAD 3D CAD Renderings</h3>
+    <p>3D dimensional renderings exported directly from the OpenSCAD model for visual reference during assembly:</p>
 
     <div class="image-grid">
         <div class="image-card">
             <img src="./mudroom_angled_view.png?v=4" alt="Mudroom Layout Overview">
-            <p class="image-caption">Figure 1: Angled Overview showing forest green cabinet bases with craftsman baseboard trim, natural honey butcher block benchtops with uniform 0.5" overhangs, soft arched locker valances, dark charcoal baskets, and metallic bronze hooks.</p>
+            <p class="image-caption">Figure 3: Angled Overview showing forest green cabinet bases with craftsman baseboard trim, natural honey butcher block benchtops with uniform 0.5" overhangs, soft arched locker valances, dark charcoal baskets, and metallic bronze hooks.</p>
         </div>
         <div class="image-card">
             <img src="./mudroom_lockers_detail.png?v=4" alt="Lockers Close-up Detail">
-            <p class="image-caption">Figure 2: Close-up of the 4 locker bays showing the soft arched valances, beadboard backing, elevated child-height hooks (56" off floor, staggered depth), individual baskets, and green recessed baseboard wrap.</p>
+            <p class="image-caption">Figure 4: Close-up of the 4 locker bays showing the soft arched valances, beadboard backing, elevated child-height hooks (56" off floor, staggered depth), individual baskets, and green recessed baseboard wrap.</p>
         </div>
     </div>
 
