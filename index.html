@@ -184,18 +184,127 @@
             color: var(--primary-color);
         }
 
-        /* ASCII Code Block */
-        pre {
-            background-color: #2b2b2b;
-            color: #a9b7c6;
-            padding: 20px;
-            border-radius: 8px;
+        /* Architectural Blueprint Cards */
+        .blueprint-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            margin: 24px 0;
+            box-shadow: var(--shadow);
+        }
+
+        .blueprint-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 14px 20px;
+            background-color: #fafaf9;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .blueprint-title {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 1.02rem;
+            margin: 0;
+        }
+
+        .blueprint-scale {
+            font-size: 0.8rem;
+            color: #6b726e;
+            font-weight: 500;
+        }
+
+        .blueprint-svg-wrap {
+            padding: 16px 16px 12px 16px;
+            background: #fcfcfa;
             overflow-x: auto;
-            font-family: 'Courier New', Courier, monospace;
-            font-size: 0.9rem;
+        }
+
+        .blueprint-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        .blueprint-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 12px 20px;
+            background-color: #fafaf9;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.82rem;
+            color: #4f5753;
+        }
+
+        .legend-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .legend-swatch {
+            width: 14px;
+            height: 14px;
+            border-radius: 3px;
+            display: inline-block;
+            border: 1px solid rgba(0, 0, 0, 0.18);
+        }
+
+        /* Critical Specs Grid */
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin: 20px 0 28px 0;
+        }
+
+        .spec-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 14px 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .spec-value {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            line-height: 1.15;
+            margin-bottom: 4px;
+        }
+
+        .spec-label {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #3a4540;
+            margin-bottom: 4px;
+        }
+
+        .spec-note {
+            font-size: 0.78rem;
+            color: #6b726e;
             line-height: 1.4;
-            margin: 20px 0;
-            box-shadow: inset 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 720px) {
+            .specs-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .specs-grid {
+                grid-template-columns: 1fr;
+            }
         }
 
         /* Alerts */
@@ -458,39 +567,432 @@
     </div>
 
     <h2>2. Spatial Layout &amp; Dimensions (Measured from East Wall Corner)</h2>
-    <p>For ease of measurement during construction, all layout coordinates below are measured <strong>Westward from the East Wall corner (0")</strong>:</p>
+    <p>All horizontal coordinates are measured <strong>Westward from the East Wall corner (0")</strong>. Both drawings below are rendered true-to-scale from the OpenSCAD model.</p>
 
-<pre>
-[West Wall]       &lt;-- Measuring out from East Wall Corner (0") &lt;--       [East Wall]
-+----------------------------------------------------------------------------------+
-| 108"           89"                     53"                              0"       |
-| Open Walkway    | Door Opening (36" W)  | Clear Space (53" total)                |
-| (19" space)     |                       | - North Bench Base (0" to 49")         |
-|                 |                       | - Gap to Trim: 4"                      |
-+----------------------------------------------------------------------------------+
-                                                                         |
-                                                                         | East Wall (71")
-                                                                         | - North Bench:  53" to 71"
-                                                                         | - East Bench:   18" to 53"
-                                                                         | - Locker Bench:  0" to 18"
-                                                                         v
-+----------------------------------------------------------------------------------+
-| 108"           86"                     50"                              0"       |
-| Solid Wall      | Open Walkway (36" W)  | Clear Space (50" total)                |
-| (22" space for  |                       | - Locker Base (0" to 44.75")           |
-|  drop zone)     |                       | - Gap to Trim: 5.25"                   |
-+----------------------------------------------------------------------------------+
-</pre>
+    <!-- Blueprint 1: Top-Down Floor Plan -->
+    <div class="blueprint-card">
+        <div class="blueprint-header">
+            <div class="blueprint-title">Plan View — Top-Down Floor Layout</div>
+            <div class="blueprint-scale">Interior: 108" W × 71" D &bull; Datum 0" at East Wall</div>
+        </div>
+        <div class="blueprint-svg-wrap">
+            <svg class="blueprint-svg" viewBox="0 0 860 620" role="img" aria-label="True-to-scale top-down floor plan of the 108 inch by 71 inch mudroom showing U-shaped benches, 4-bay lockers, windows, and door swing">
+                <defs>
+                    <pattern id="grid-small" width="27" height="27" patternUnits="userSpaceOnUse">
+                        <path d="M 27 0 L 0 0 0 27" fill="none" stroke="#efefea" stroke-width="1"/>
+                    </pattern>
+                    <pattern id="wall-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                        <line x1="0" y1="0" x2="0" y2="8" stroke="#c8ccc9" stroke-width="1.5"/>
+                    </pattern>
+                    <marker id="dim-tick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 1 9 L 9 1" stroke="#4a5550" stroke-width="1.6"/>
+                    </marker>
+                    <marker id="arrow-left" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#152c16" stroke-width="1.6"/>
+                    </marker>
+                </defs>
 
-    <h3>Critical Specifications:</h3>
-    <ul>
-        <li><strong>Bench Height:</strong> <code>18.0"</code> off the floor (with a <code>3.5"</code> toe kick, <code>13"</code> carcass, and <code>1.5"</code> solid wood top with a uniform <code>0.5"</code> front overhang).</li>
-        <li><strong>Locker Height:</strong> <code>90.0"</code> total height (ends exactly <code>6"</code> below the window trim).</li>
-        <li><strong>Locker Depth:</strong> <code>18.0"</code> (outer box dimension).</li>
-        <li><strong>Locker Bay Width:</strong> <code>10.25"</code> interior width in each of the 4 individual bays.</li>
-        <li><strong>Hook Height:</strong> <code>56.0"</code> off the floor (leaves 28"+ clearance above seat baskets so coats hang freely).</li>
-        <li><strong>Backing Panel:</strong> <code>1/4"</code> thick beadboard backing sheet.</li>
-    </ul>
+                <!-- Subtle drafting grid -->
+                <rect x="112.8" y="116" width="583.2" height="383.4" fill="url(#grid-small)"/>
+
+                <!-- Direction header -->
+                <text x="112.8" y="20" font-size="11.5" font-weight="600" fill="#5e6763">WEST (OPEN)</text>
+                <text x="696" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#152c16">EAST WALL DATUM (0")</text>
+                <line x1="538" y1="16" x2="215" y2="16" stroke="#152c16" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow-left)"/>
+                <rect x="298" y="6" width="176" height="18" fill="#fcfcfa"/>
+                <text x="386" y="19" text-anchor="middle" font-size="10.5" font-weight="600" fill="#152c16">Measuring Westward from 0"</text>
+
+                <!-- Top Datum Ruler (North Wall) -->
+                <line x1="112.8" y1="42" x2="696" y2="42" stroke="#9aa39e" stroke-width="1"/>
+                <g stroke="#6c7570" stroke-width="1">
+                    <line x1="696" y1="36" x2="696" y2="48"/>
+                    <line x1="409.8" y1="36" x2="409.8" y2="48"/>
+                    <line x1="215.4" y1="36" x2="215.4" y2="48"/>
+                    <line x1="112.8" y1="36" x2="112.8" y2="48"/>
+                </g>
+                <g font-size="10.5" font-weight="600" fill="#3a443f" text-anchor="middle">
+                    <text x="696" y="33">0"</text>
+                    <text x="409.8" y="33">53"</text>
+                    <text x="215.4" y="33">89"</text>
+                    <text x="112.8" y="33">108"</text>
+                </g>
+
+                <!-- North Segment Dimension Chain -->
+                <g stroke="#5b6661" stroke-width="1">
+                    <!-- 19" Open Walkway -->
+                    <line x1="112.8" y1="68" x2="215.4" y2="68" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <!-- 36" North Door -->
+                    <line x1="215.4" y1="68" x2="409.8" y2="68" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <!-- 4" Gap -->
+                    <line x1="409.8" y1="68" x2="431.4" y2="68"/>
+                    <!-- 49" North Bench -->
+                    <line x1="431.4" y1="68" x2="696" y2="68" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <!-- Extension lines -->
+                    <line x1="112.8" y1="60" x2="112.8" y2="88" stroke="#c0c7c3"/>
+                    <line x1="215.4" y1="60" x2="215.4" y2="88" stroke="#c0c7c3"/>
+                    <line x1="409.8" y1="60" x2="409.8" y2="88" stroke="#c0c7c3"/>
+                    <line x1="431.4" y1="60" x2="431.4" y2="88" stroke="#c0c7c3"/>
+                    <line x1="696" y1="60" x2="696" y2="88" stroke="#c0c7c3"/>
+                </g>
+                <g font-size="11" fill="#2c3531" text-anchor="middle">
+                    <text x="164.1" y="62" font-weight="600">19"</text>
+                    <text x="164.1" y="81" font-size="9.5" fill="#6b726e">Walkway</text>
+                    <text x="312.6" y="62" font-weight="600">36" Entry Door</text>
+                    <text x="420.6" y="62" font-size="9.5" font-weight="600" fill="#a35b1c">4"</text>
+                    <text x="563.7" y="62" font-weight="700" fill="#152c16">49.0" North Bench Base</text>
+                    <text x="563.7" y="81" font-size="9.5" fill="#4f6d82">42" North Window centered in 53" wall</text>
+                </g>
+
+                <!-- Walls (4.5" thick = 24.3px) -->
+                <!-- North Wall segments -->
+                <rect x="112.8" y="91.7" width="102.6" height="24.3" fill="url(#wall-hatch)" stroke="#4f5753" stroke-width="1.4"/>
+                <rect x="409.8" y="91.7" width="310.5" height="24.3" fill="url(#wall-hatch)" stroke="#4f5753" stroke-width="1.4"/>
+                <!-- North Window (42" centered in 53" -> 5.5" to 47.5" from East: x=439.5 to 666.3) -->
+                <rect x="439.5" y="91.7" width="226.8" height="24.3" fill="#e6f3fa" stroke="#4f7ea1" stroke-width="1.4"/>
+                <line x1="439.5" y1="101" x2="666.3" y2="101" stroke="#4f7ea1" stroke-width="1"/>
+                <line x1="439.5" y1="106.5" x2="666.3" y2="106.5" stroke="#4f7ea1" stroke-width="1"/>
+
+                <!-- East Wall (Right) -->
+                <rect x="696" y="116" width="24.3" height="383.4" fill="url(#wall-hatch)" stroke="#4f5753" stroke-width="1.4"/>
+                <!-- East Window (42" wide, 2" from North -> y=126.8 to 353.6) -->
+                <rect x="696" y="126.8" width="24.3" height="226.8" fill="#e6f3fa" stroke="#4f7ea1" stroke-width="1.4"/>
+                <line x1="705.5" y1="126.8" x2="705.5" y2="353.6" stroke="#4f7ea1" stroke-width="1"/>
+                <line x1="711" y1="126.8" x2="711" y2="353.6" stroke="#4f7ea1" stroke-width="1"/>
+
+                <!-- South Wall segments -->
+                <rect x="112.8" y="499.4" width="118.8" height="24.3" fill="url(#wall-hatch)" stroke="#4f5753" stroke-width="1.4"/>
+                <rect x="426" y="499.4" width="294.3" height="24.3" fill="url(#wall-hatch)" stroke="#4f5753" stroke-width="1.4"/>
+
+                <!-- West Open Boundary -->
+                <line x1="112.8" y1="116" x2="112.8" y2="499.4" stroke="#9aa39e" stroke-width="1.2" stroke-dasharray="6,5"/>
+
+                <!-- North Door Inward Swing Wedge & Arc (36" = 194.4px, hinged at East jamb x=409.8, y=116) -->
+                <path d="M 409.8 116 L 215.4 116 A 194.4 194.4 0 0 0 409.8 310.4 Z" fill="rgba(217, 119, 6, 0.09)"/>
+                <path d="M 215.4 116 A 194.4 194.4 0 0 0 409.8 310.4" fill="none" stroke="#c27429" stroke-width="1.5" stroke-dasharray="6,4"/>
+                <!-- Door leaf (shown at 90 deg inward) -->
+                <rect x="405.5" y="116" width="8.5" height="194.4" fill="#c99c6e" stroke="#7c5228" stroke-width="1.2" rx="1"/>
+                <text x="325" y="218" text-anchor="middle" font-size="10.5" font-weight="600" fill="#9a5514">Inward Door Swing</text>
+                <text x="325" y="232" text-anchor="middle" font-size="9.5" fill="#9a5514">(Add hinge-pin doorstop)</text>
+
+                <!-- South Doorway Open Passage Indicator -->
+                <line x1="231.6" y1="499.4" x2="426" y2="499.4" stroke="#9aa39e" stroke-width="1" stroke-dasharray="4,4"/>
+                <text x="328.8" y="486" text-anchor="middle" font-size="10" font-weight="600" fill="#5e6763">Open Doorway to Sink / Laundry Room</text>
+
+                <!-- U-SHAPED BUILT-IN BENCHTOPS (18.5" deep honey butcher block) -->
+                <!-- 1. North Bench Top (49.0" x 18.5") -->
+                <rect x="431.4" y="116" width="264.6" height="99.9" fill="#e6c499" stroke="#a6753f" stroke-width="1.6"/>
+                <!-- North Bench 2-bin base outline (dashed) -->
+                <line x1="431.4" y1="213.2" x2="598.8" y2="213.2" stroke="#152c16" stroke-width="1" stroke-dasharray="3,3" opacity="0.5"/>
+                <line x1="515.1" y1="116" x2="515.1" y2="213.2" stroke="#a6753f" stroke-width="1" stroke-dasharray="3,3" opacity="0.65"/>
+                <text x="563.7" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#3e2a14">North Bench</text>
+                <text x="563.7" y="176" text-anchor="middle" font-size="10" fill="#5e4324">49.0" × 18.5" top &bull; 2 bins under</text>
+
+                <!-- 2. East Bench Top (34.0" x 18.5", fits cleanly between North & South tops) -->
+                <rect x="596.1" y="215.9" width="99.9" height="183.6" fill="#e6c499" stroke="#a6753f" stroke-width="1.6"/>
+                <!-- East Bench 3-bin dividers (dashed) -->
+                <line x1="598.8" y1="277.1" x2="696" y2="277.1" stroke="#a6753f" stroke-width="1" stroke-dasharray="3,3" opacity="0.65"/>
+                <line x1="598.8" y1="338.3" x2="696" y2="338.3" stroke="#a6753f" stroke-width="1" stroke-dasharray="3,3" opacity="0.65"/>
+                <text x="646" y="303" text-anchor="middle" font-size="11.5" font-weight="700" fill="#3e2a14">East Bench</text>
+                <text x="646" y="318" text-anchor="middle" font-size="9.5" fill="#5e4324">34.0" × 18.5"</text>
+                <text x="646" y="331" text-anchor="middle" font-size="9.5" fill="#5e4324">3 bins under</text>
+
+                <!-- 3. South Locker Bench Top (44.75" x 18.5") -->
+                <rect x="454.35" y="399.5" width="241.65" height="99.9" fill="#e6c499" stroke="#a6753f" stroke-width="1.6"/>
+                <!-- 4-Bay Forest Green Upper Locker Footprint Overlay (18.0" deep = 97.2px) -->
+                <rect x="454.35" y="402.2" width="241.65" height="97.2" fill="rgba(21, 44, 22, 0.86)" stroke="#152c16" stroke-width="1.8"/>
+                <!-- 4 individual locker bays (10.25" = 55.35px each) -->
+                <g fill="rgba(255,255,255,0.08)" stroke="#4f7754" stroke-width="1">
+                    <rect x="458.4" y="405" width="55.35" height="91.5" rx="1.5"/>
+                    <rect x="517.8" y="405" width="55.35" height="91.5" rx="1.5"/>
+                    <rect x="577.2" y="405" width="55.35" height="91.5" rx="1.5"/>
+                    <rect x="636.6" y="405" width="55.35" height="91.5" rx="1.5"/>
+                </g>
+                <g font-size="9.5" font-weight="600" fill="#dce8de" text-anchor="middle">
+                    <text x="486.1" y="434">Bay 1</text>
+                    <text x="545.5" y="434">Bay 2</text>
+                    <text x="604.9" y="434">Bay 3</text>
+                    <text x="664.3" y="434">Bay 4</text>
+                </g>
+                <text x="575.2" y="460" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4-Bay Tall Lockers (90" H)</text>
+                <text x="575.2" y="476" text-anchor="middle" font-size="9.5" fill="#cfe0d1">44.75" W × 18" D &bull; 10.25" bays &bull; 2 lower bins</text>
+
+                <!-- Clear Interior Floor Space Callout (34.0" between benches) -->
+                <line x1="516" y1="218" x2="516" y2="397" stroke="#2d5a34" stroke-width="1.2" stroke-dasharray="4,3"/>
+                <line x1="510" y1="218" x2="522" y2="218" stroke="#2d5a34" stroke-width="1.4"/>
+                <line x1="510" y1="397" x2="522" y2="397" stroke="#2d5a34" stroke-width="1.4"/>
+                <rect x="466" y="294" width="100" height="28" rx="4" fill="#fcfcfa" stroke="#d9dfd9"/>
+                <text x="516" y="307" text-anchor="middle" font-size="10.5" font-weight="700" fill="#152c16">34.0" Clear</text>
+                <text x="516" y="318" text-anchor="middle" font-size="9" fill="#5e6763">Floor between benches</text>
+
+                <!-- East Wall Dimension Chain (Right Side) -->
+                <g stroke="#5b6661" stroke-width="1">
+                    <!-- Segment chain at x=754 -->
+                    <line x1="754" y1="116" x2="754" y2="215.9" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <line x1="754" y1="215.9" x2="754" y2="399.5" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <line x1="754" y1="399.5" x2="754" y2="499.4" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <!-- Overall 71" chain at x=814 -->
+                    <line x1="814" y1="116" x2="814" y2="499.4" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <!-- Extension lines -->
+                    <line x1="724" y1="116" x2="824" y2="116" stroke="#c0c7c3"/>
+                    <line x1="724" y1="215.9" x2="764" y2="215.9" stroke="#c0c7c3"/>
+                    <line x1="724" y1="399.5" x2="764" y2="399.5" stroke="#c0c7c3"/>
+                    <line x1="724" y1="499.4" x2="824" y2="499.4" stroke="#c0c7c3"/>
+                </g>
+                <g font-size="10.5" fill="#2c3531">
+                    <text x="762" y="169" font-weight="600">18.5"</text>
+                    <text x="762" y="305" font-weight="700" fill="#152c16">34.0"</text>
+                    <text x="762" y="318" font-size="9" fill="#5e6763">East top</text>
+                    <text x="762" y="453" font-weight="600">18.5"</text>
+                    <text x="824" y="304" font-weight="700" fill="#152c16" transform="rotate(-90 834 308)">71.0" East Wall</text>
+                </g>
+                <!-- East Window tag -->
+                <text x="734" y="242" font-size="9.5" font-weight="600" fill="#4f7ea1" transform="rotate(-90 734 242)" text-anchor="middle">42" East Window</text>
+
+                <!-- South Segment Dimension Chain -->
+                <g stroke="#5b6661" stroke-width="1">
+                    <line x1="112.8" y1="554" x2="231.6" y2="554" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <line x1="231.6" y1="554" x2="426" y2="554" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <line x1="426" y1="554" x2="454.35" y2="554"/>
+                    <line x1="454.35" y1="554" x2="696" y2="554" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <!-- Extension lines -->
+                    <line x1="112.8" y1="528" x2="112.8" y2="564" stroke="#c0c7c3"/>
+                    <line x1="231.6" y1="528" x2="231.6" y2="564" stroke="#c0c7c3"/>
+                    <line x1="426" y1="528" x2="426" y2="564" stroke="#c0c7c3"/>
+                    <line x1="454.35" y1="528" x2="454.35" y2="564" stroke="#c0c7c3"/>
+                    <line x1="696" y1="528" x2="696" y2="564" stroke="#c0c7c3"/>
+                </g>
+                <g font-size="11" fill="#2c3531" text-anchor="middle">
+                    <text x="172.2" y="547" font-weight="600">22"</text>
+                    <text x="172.2" y="568" font-size="9.5" fill="#6b726e">Drop Zone</text>
+                    <text x="328.8" y="547" font-weight="600">36" Open Walkway</text>
+                    <text x="440.2" y="547" font-size="9.5" font-weight="600" fill="#a35b1c">5.25"</text>
+                    <text x="575.2" y="547" font-weight="700" fill="#152c16">44.75" Locker Base</text>
+                    <text x="575.2" y="568" font-size="9.5" fill="#6b726e">1.25" clear of 4" door casing</text>
+                </g>
+
+                <!-- Bottom Datum Ruler (South Wall) -->
+                <line x1="112.8" y1="592" x2="696" y2="592" stroke="#9aa39e" stroke-width="1"/>
+                <g stroke="#6c7570" stroke-width="1">
+                    <line x1="696" y1="586" x2="696" y2="598"/>
+                    <line x1="426" y1="586" x2="426" y2="598"/>
+                    <line x1="231.6" y1="586" x2="231.6" y2="598"/>
+                    <line x1="112.8" y1="586" x2="112.8" y2="598"/>
+                </g>
+                <g font-size="10.5" font-weight="600" fill="#3a443f" text-anchor="middle">
+                    <text x="696" y="611">0"</text>
+                    <text x="426" y="611">50"</text>
+                    <text x="231.6" y="611">86"</text>
+                    <text x="112.8" y="611">108"</text>
+                </g>
+            </svg>
+        </div>
+        <div class="blueprint-legend">
+            <span class="legend-item"><span class="legend-swatch" style="background:#e6c499;border-color:#a6753f;"></span>Honey Butcher Block (18.5" D, 18" H)</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#152c16;"></span>Forest Green Upper Lockers (90" H)</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#e6f3fa;border-color:#4f7ea1;"></span>Windows (42" W)</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:rgba(217,119,6,0.18);border-color:#c27429;"></span>Inward Door Swing Clearance</span>
+        </div>
+    </div>
+
+    <!-- Blueprint 2: South Wall Front Elevation -->
+    <div class="blueprint-card">
+        <div class="blueprint-header">
+            <div class="blueprint-title">Front Elevation — South Wall Lockers &amp; Doorway</div>
+            <div class="blueprint-scale">Facing South &bull; East Corner (0") on Left &bull; Ceiling 108" (9 ft)</div>
+        </div>
+        <div class="blueprint-svg-wrap">
+            <svg class="blueprint-svg" viewBox="0 0 890 480" role="img" aria-label="True-to-scale front elevation of the South wall showing the 90 inch tall 4-bay forest green locker unit, 18 inch benchtop, 3.5 inch toe-kick, staggered bronze hooks, and 80 inch doorway">
+                <!-- Room background (108" wide x 108" tall at 3.8px/in: x=68 to 478.4, y=28 to 438.4) -->
+                <rect x="68" y="28" width="410.4" height="410.4" fill="#f7f7f4" stroke="#b9beb9" stroke-width="1.2"/>
+                <!-- Floor line -->
+                <line x1="48" y1="438.4" x2="500" y2="438.4" stroke="#4f5753" stroke-width="2"/>
+                <text x="68" y="458" font-size="10.5" font-weight="700" fill="#152c16">East Corner (0")</text>
+                <text x="478.4" y="458" text-anchor="end" font-size="10.5" font-weight="600" fill="#5e6763">West (108")</text>
+
+                <!-- Reference dashed lines across room -->
+                <!-- 96" Window Trim Top Reference (y = 438.4 - 96*3.8 = 73.6) -->
+                <line x1="68" y1="73.6" x2="510" y2="73.6" stroke="#4f7ea1" stroke-width="1" stroke-dasharray="5,4"/>
+                <!-- 30" Window Sill Reference (y = 438.4 - 30*3.8 = 324.4) -->
+                <line x1="68" y1="324.4" x2="510" y2="324.4" stroke="#4f7ea1" stroke-width="1" stroke-dasharray="5,4" opacity="0.65"/>
+
+                <!-- SOUTH DOORWAY (50" to 86" -> x=258 to 394.8, height 80" -> y=134.4 to 438.4) -->
+                <!-- 4" White Casing Trim (15.2px) -->
+                <rect x="242.8" y="119.2" width="167.2" height="319.2" fill="#ffffff" stroke="#c5cac6" stroke-width="1.2"/>
+                <!-- Doorway Opening -->
+                <rect x="258" y="134.4" width="136.8" height="304" fill="#eef3ee" stroke="#9ea6a1" stroke-width="1.2"/>
+                <text x="326.4" y="280" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4f5753">South Doorway</text>
+                <text x="326.4" y="296" text-anchor="middle" font-size="10" fill="#6b726e">36" W × 80" H</text>
+
+                <!-- 4-BAY LOCKER UNIT (0" to 44.75" -> x=68 to 238.05, height 90" -> y=96.4 to 438.4) -->
+                <!-- Recessed Craftsman Baseboard Toe-Kick (3.5" = 13.3px -> y=425.1 to 438.4) -->
+                <rect x="68" y="425.1" width="170.05" height="13.3" fill="#102211" stroke="#0b170c" stroke-width="1"/>
+                <!-- Lower Carcass (3.5" to 16.5" -> y=375.7 to 425.1) -->
+                <rect x="68" y="375.7" width="170.05" height="49.4" fill="#18341a" stroke="#0d1e0e" stroke-width="1.2"/>
+                <!-- East bench cutaway overlap (left 18" = 68.4px -> x=68 to 136.4) -->
+                <rect x="68" y="375.7" width="68.4" height="49.4" fill="#1f4122" stroke="#345c36" stroke-width="1" stroke-dasharray="3,2"/>
+                <!-- 2 Visible Lower Charcoal Bins -->
+                <rect x="140.5" y="384.5" width="42" height="37" fill="#404447" stroke="#222526" stroke-width="1" rx="1"/>
+                <rect x="156" y="393" width="11" height="4.2" fill="#1c1e1f" rx="1"/>
+                <rect x="189.5" y="384.5" width="42" height="37" fill="#404447" stroke="#222526" stroke-width="1" rx="1"/>
+                <rect x="205" y="393" width="11" height="4.2" fill="#1c1e1f" rx="1"/>
+
+                <!-- Honey Butcher Block Benchtop (1.5" thick = 5.7px -> y=370.0 to 375.7) -->
+                <rect x="68" y="370" width="170.05" height="5.7" fill="#d9ad7c" stroke="#996b38" stroke-width="1"/>
+
+                <!-- Upper Locker Box Outer Shell (18" to 90" -> y=96.4 to 370.0) -->
+                <rect x="68" y="96.4" width="170.05" height="273.6" fill="#18341a" stroke="#0d1e0e" stroke-width="1.4"/>
+
+                <!-- 4 Locker Bays (each 10.25" = 38.95px wide, dividers 2.85px): x starts at 70.85, 112.65, 154.45, 196.25 -->
+                <!-- Upper Cubbies (78" to 89.25" -> y=99.3 to 142.0) with soft arches & charcoal bins -->
+                <g>
+                    <!-- Bay 1 Upper -->
+                    <rect x="70.85" y="99.3" width="38.95" height="42.7" fill="#0b170c"/>
+                    <rect x="73.3" y="107.5" width="34" height="34" fill="#404447" rx="1"/>
+                    <rect x="85" y="115" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
+                    <path d="M 70.85 99.3 H 109.8 V 112 Q 90.3 100.5 70.85 112 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.6"/>
+
+                    <!-- Bay 2 Upper -->
+                    <rect x="112.65" y="99.3" width="38.95" height="42.7" fill="#0b170c"/>
+                    <rect x="115.1" y="107.5" width="34" height="34" fill="#404447" rx="1"/>
+                    <rect x="126.8" y="115" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
+                    <path d="M 112.65 99.3 H 151.6 V 112 Q 132.1 100.5 112.65 112 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.6"/>
+
+                    <!-- Bay 3 Upper -->
+                    <rect x="154.45" y="99.3" width="38.95" height="42.7" fill="#0b170c"/>
+                    <rect x="156.9" y="107.5" width="34" height="34" fill="#404447" rx="1"/>
+                    <rect x="168.6" y="115" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
+                    <path d="M 154.45 99.3 H 193.4 V 112 Q 173.9 100.5 154.45 112 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.6"/>
+
+                    <!-- Bay 4 Upper -->
+                    <rect x="196.25" y="99.3" width="38.95" height="42.7" fill="#0b170c"/>
+                    <rect x="198.7" y="107.5" width="34" height="34" fill="#404447" rx="1"/>
+                    <rect x="210.4" y="115" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
+                    <path d="M 196.25 99.3 H 235.2 V 112 Q 215.7 100.5 196.25 112 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.6"/>
+                </g>
+
+                <!-- Main Coat Bays (18" to 77.25" -> y=144.9 to 370.0) with arches, bronze hooks & 8" seat bins -->
+                <g>
+                    <!-- Bay interiors -->
+                    <rect x="70.85" y="144.9" width="38.95" height="225.1" fill="#0b170c"/>
+                    <rect x="112.65" y="144.9" width="38.95" height="225.1" fill="#0b170c"/>
+                    <rect x="154.45" y="144.9" width="38.95" height="225.1" fill="#0b170c"/>
+                    <rect x="196.25" y="144.9" width="38.95" height="225.1" fill="#0b170c"/>
+
+                    <!-- Main bay arched valances -->
+                    <path d="M 70.85 144.9 H 109.8 V 160 Q 90.3 146.5 70.85 160 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.7"/>
+                    <path d="M 112.65 144.9 H 151.6 V 160 Q 132.1 146.5 112.65 160 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.7"/>
+                    <path d="M 154.45 144.9 H 193.4 V 160 Q 173.9 146.5 154.45 160 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.7"/>
+                    <path d="M 196.25 144.9 H 235.2 V 160 Q 215.7 146.5 196.25 160 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.7"/>
+
+                    <!-- Staggered Bronze Coat Hooks (57.5" left = y 219.9, 54.5" right = y 231.3) -->
+                    <g fill="#cfa162">
+                        <circle cx="76" cy="219.9" r="2.6"/><circle cx="104.5" cy="231.3" r="2.6"/>
+                        <circle cx="117.8" cy="219.9" r="2.6"/><circle cx="146.3" cy="231.3" r="2.6"/>
+                        <circle cx="159.6" cy="219.9" r="2.6"/><circle cx="188.1" cy="231.3" r="2.6"/>
+                        <circle cx="201.4" cy="219.9" r="2.6"/><circle cx="229.9" cy="231.3" r="2.6"/>
+                    </g>
+
+                    <!-- 4 Seat-Level Charcoal Bins (8" tall = 30.4px -> y=339.6 to 370.0) -->
+                    <rect x="73.3" y="339.6" width="34" height="30" fill="#404447" rx="1"/>
+                    <rect x="85" y="347" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
+                    <rect x="115.1" y="339.6" width="34" height="30" fill="#404447" rx="1"/>
+                    <rect x="126.8" y="347" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
+                    <rect x="156.9" y="339.6" width="34" height="30" fill="#404447" rx="1"/>
+                    <rect x="168.6" y="347" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
+                    <rect x="198.7" y="339.6" width="34" height="30" fill="#404447" rx="1"/>
+                    <rect x="210.4" y="347" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
+                </g>
+
+                <!-- Horizontal Clearance Highlight between Locker & Doorway Casing -->
+                <line x1="238.05" y1="88" x2="242.8" y2="88" stroke="#a35b1c" stroke-width="2"/>
+                <rect x="213" y="75" width="55" height="12" rx="3" fill="#f7f7f4"/>
+                <text x="240.4" y="84" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a35b1c">1.25" clear</text>
+
+                <!-- RIGHT-SIDE VERTICAL ELEVATION LEADER SCHEDULE -->
+                <g stroke="#8e9893" stroke-width="1" stroke-dasharray="3,3">
+                    <!-- 108" Ceiling -->
+                    <line x1="478.4" y1="28" x2="510" y2="28"/>
+                    <!-- 90" Locker Top -->
+                    <line x1="238.05" y1="96.4" x2="510" y2="96.4" stroke="#152c16"/>
+                    <!-- 80" Doorway -->
+                    <line x1="394.8" y1="134.4" x2="510" y2="134.4"/>
+                    <!-- 56" Hooks -->
+                    <line x1="235.2" y1="225.6" x2="510" y2="225.6" stroke="#b38042"/>
+                    <!-- 18" Benchtop -->
+                    <line x1="238.05" y1="370" x2="510" y2="370" stroke="#996b38"/>
+                    <!-- 3.5" Toe-kick -->
+                    <line x1="238.05" y1="425.1" x2="510" y2="425.1"/>
+                </g>
+
+                <!-- Elevation Callout Labels -->
+                <g font-size="11.5">
+                    <text x="518" y="32" font-weight="700" fill="#3a443f">108.0"</text>
+                    <text x="572" y="32" fill="#5e6763">Ceiling Height (9 ft)</text>
+
+                    <text x="518" y="77" font-weight="700" fill="#4f7ea1">96.0"</text>
+                    <text x="572" y="77" fill="#4f7ea1">East Window Trim Top (6" above lockers)</text>
+
+                    <text x="518" y="100" font-weight="700" fill="#152c16">90.0"</text>
+                    <text x="572" y="100" fill="#152c16" font-weight="600">Locker Unit Top (12" upper cubbies)</text>
+
+                    <text x="518" y="138" font-weight="700" fill="#3a443f">80.0"</text>
+                    <text x="572" y="138" fill="#5e6763">South Doorway Opening (+ 4" trim casing)</text>
+
+                    <text x="518" y="229" font-weight="700" fill="#9a692b">56.0"</text>
+                    <text x="572" y="229" fill="#5e4324">Staggered Bronze Hooks (57.5" L / 54.5" R)</text>
+
+                    <text x="518" y="328" font-weight="700" fill="#4f7ea1">30.0"</text>
+                    <text x="572" y="328" fill="#4f7ea1">East Window Sill (12" above benchtop)</text>
+
+                    <text x="518" y="374" font-weight="700" fill="#8f5f2d">18.0"</text>
+                    <text x="572" y="374" fill="#3e2a14" font-weight="600">Butcher Block Top (1.5" thick, 0.5" overhang)</text>
+
+                    <text x="518" y="429" font-weight="700" fill="#3a443f">3.5"</text>
+                    <text x="572" y="429" fill="#5e6763">Craftsman Baseboard Toe-Kick (2.5" recessed)</text>
+                </g>
+
+                <!-- Left Vertical Bracket for 28"+ Coat Clearance -->
+                <line x1="46" y1="225.6" x2="46" y2="339.6" stroke="#152c16" stroke-width="1.2"/>
+                <line x1="40" y1="225.6" x2="52" y2="225.6" stroke="#152c16" stroke-width="1.2"/>
+                <line x1="40" y1="339.6" x2="52" y2="339.6" stroke="#152c16" stroke-width="1.2"/>
+                <text x="36" y="283" text-anchor="middle" font-size="9.5" font-weight="600" fill="#152c16" transform="rotate(-90 36 283)">28"+ coat clearance</text>
+            </svg>
+        </div>
+    </div>
+
+    <h3>Critical Specifications</h3>
+    <div class="specs-grid">
+        <div class="spec-card">
+            <div class="spec-value">18.0"</div>
+            <div class="spec-label">Bench Height</div>
+            <div class="spec-note">3.5" toe-kick + 13" carcass + 1.5" butcher block with 0.5" front overhang.</div>
+        </div>
+        <div class="spec-card">
+            <div class="spec-value">90.0"</div>
+            <div class="spec-label">Locker Total Height</div>
+            <div class="spec-note">Ends exactly 6" below the 96" window trim and 18" below the 9' ceiling.</div>
+        </div>
+        <div class="spec-card">
+            <div class="spec-value">18.0"</div>
+            <div class="spec-label">Cabinet Box Depth</div>
+            <div class="spec-note">18.5" benchtop depth; leaves 34.0" clear walking width between opposing benches.</div>
+        </div>
+        <div class="spec-card">
+            <div class="spec-value">10.25"</div>
+            <div class="spec-label">Locker Bay Width</div>
+            <div class="spec-note">4 individual bays (44.75" overall) staying 1.25" clear of South doorway trim.</div>
+        </div>
+        <div class="spec-card">
+            <div class="spec-value">56.0"</div>
+            <div class="spec-label">Staggered Hook Height</div>
+            <div class="spec-note">57.5" left / 54.5" right; leaves 28"+ hang clearance above 8" seat bins.</div>
+        </div>
+        <div class="spec-card">
+            <div class="spec-value">1/4"</div>
+            <div class="spec-label">Beadboard Backing</div>
+            <div class="spec-note">Painted dark forest green, paired with 3" top &amp; 2" bottom stud-mounted cleats.</div>
+        </div>
+    </div>
 
     <h2>3. Material &amp; Shopping List</h2>
 
