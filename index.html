@@ -398,28 +398,178 @@
             border: 1px solid #f5d3a7;
         }
 
+        /* Structured Shopping Lists */
+        .shop-list {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .shop-row {
+            display: grid;
+            grid-template-columns: 54px minmax(0, 1fr) auto;
+            gap: 4px 16px;
+            align-items: start;
+            padding: 13px 0;
+            border-bottom: 1px solid #efefe9;
+        }
+
+        .shop-row:first-child {
+            padding-top: 4px;
+        }
+
+        .shop-row:last-child {
+            border-bottom: none;
+            padding-bottom: 2px;
+        }
+
+        .shop-qty {
+            font-size: 0.78rem;
+            font-weight: 600;
+            font-variant-numeric: tabular-nums;
+            text-align: center;
+            padding: 3px 6px;
+            border-radius: 6px;
+            background-color: #f3f3ee;
+            color: var(--primary-color);
+            border: 1px solid #e6e6de;
+            margin-top: 1px;
+            white-space: nowrap;
+        }
+
+        .shop-qty-opt {
+            background-color: transparent;
+            border: 1px dashed #c7ccc7;
+            color: #657069;
+        }
+
+        .shop-info {
+            min-width: 0;
+        }
+
+        .shop-name {
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 0.95rem;
+            line-height: 1.38;
+            margin-bottom: 3px;
+        }
+
+        .shop-desc {
+            font-size: 0.86rem;
+            color: #555c58;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        .bin-spec-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            margin-top: 10px;
+            max-width: 460px;
+            padding: 4px 12px;
+            background-color: #fafaf7;
+            border: 1px solid #ebebe5;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            color: #4a534d;
+        }
+
+        .bin-spec-item {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 6px 0;
+            border-bottom: 1px solid #efefea;
+        }
+
+        .bin-spec-item:last-child {
+            border-bottom: none;
+        }
+
+        .bin-spec-item strong {
+            color: var(--primary-color);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .bin-spec-item code {
+            font-size: 0.79rem;
+            white-space: nowrap;
+            color: #4a534d;
+            background: transparent;
+            padding: 0;
+        }
+
+        .shop-actions {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 5px;
+            padding-top: 1px;
+        }
+
         .hd-link {
             display: inline-flex;
             align-items: center;
-            gap: 3px;
-            font-size: 0.76rem;
-            font-weight: 600;
-            color: #b84400;
-            background-color: #fff4ec;
-            border: 1px solid #f5c7a7;
-            border-radius: 5px;
-            padding: 1px 7px;
-            margin-left: 6px;
+            justify-content: center;
+            gap: 4px;
+            min-width: 112px;
+            box-sizing: border-box;
+            font-size: 0.79rem;
+            font-weight: 500;
+            color: #3d5242;
+            background-color: #fafaf8;
+            border: 1px solid #dfe2dc;
+            border-radius: 6px;
+            padding: 4px 10px;
             text-decoration: none;
             white-space: nowrap;
-            vertical-align: baseline;
-            transition: background-color 0.15s ease, border-color 0.15s ease;
+            transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .hd-link .ext-arrow {
+            font-size: 0.74rem;
+            opacity: 0.6;
+            transition: transform 0.15s ease, opacity 0.15s ease;
         }
 
         .hd-link:hover {
-            background-color: #f96302;
-            border-color: #f96302;
-            color: #ffffff;
+            background-color: #eef5ef;
+            border-color: #b7ceb9;
+            color: var(--primary-color);
+        }
+
+        .hd-link:hover .ext-arrow {
+            opacity: 1;
+            transform: translate(1px, -1px);
+        }
+
+        @media (max-width: 640px) {
+            .shop-row {
+                grid-template-columns: 48px minmax(0, 1fr);
+                gap: 6px 12px;
+            }
+
+            .shop-actions {
+                grid-column: 2;
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: flex-start;
+                margin-top: 4px;
+                gap: 6px;
+            }
+
+            .hd-link {
+                min-width: 0;
+            }
+
+            .bin-spec-item {
+                flex-direction: column;
+                gap: 1px;
+            }
         }
 
         /* Progress Bar */
@@ -1121,20 +1271,130 @@
                 <span class="badge badge-time">Est. ~$664</span>
             </div>
         </div>
-        <ul>
-            <li><strong>1x 96" × 25" Unfinished Birch/Maple Butcher Block (1.5" thick):</strong> Ripped to <code>18.5"</code> depth, cut into <code>47.25"</code> (North bench, flush with window trim) and <code>44.75"</code> (South locker bench). <em>(47.25" + 44.75" = 92.0", leaving ~4.0" margin for saw kerf &amp; squaring ends.)</em> <a class="hd-link" href="https://www.homedepot.com/p/HARDWOOD-REFLECTIONS-8-ft-L-x-25-in-D-Unfinished-Birch-Butcher-Block-Countertop-with-Eased-Edge-BBCT1502598/300688697" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>1x 48" (or 50") × 25" Unfinished Birch/Maple Butcher Block (1.5" thick):</strong> Ripped to <code>18.5"</code> depth, trimmed to <code>34.0"</code> (East bench) to bridge cleanly between the North and South benchtop overhangs. <a class="hd-link" href="https://www.homedepot.com/p/HARDWOOD-REFLECTIONS-4-ft-L-x-25-in-D-Unfinished-Birch-Solid-Wood-Butcher-Block-Countertop-with-Eased-Edge-BBCT1502550/300688696" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>2x Sheets of 3/4" Veneer-Core Birch Plywood (4×8):</strong> For the North, East, and South lower carcasses. <em>(Uses ~1.1 sheets; save the remaining ~0.9 sheet for Stage 2—or buy 1 full sheet + one 2×4 handy panel if you prefer zero leftovers.)</em> <a class="hd-link" href="https://www.homedepot.com/p/Columbia-Forest-Products-3-4-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-165921/100077837" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>6x 8-ft 2x4 Framing Lumber:</strong> For the three recessed <code>3.5"</code>-tall toe-kick platforms. <a class="hd-link" href="https://www.homedepot.com/p/2-in-x-4-in-x-8-ft-2-Standard-Grade-SPF-Dimensional-Lumber-232385/321711458" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>2x 8-ft Primed 1×4 Trim Boards (MDF or Pine):</strong> <em>Craftsman baseboard wrap</em>—a standard 1×4 is literally <code>3.5"</code> tall and covers the exposed 2×4 toe-kick framing (you need ~12 linear feet total; trim/molding aisle). <a class="hd-link" href="https://www.homedepot.com/p/1-in-x-4-in-x-8-ft-Primed-MDF-Board-Common-11-16-in-x-3-1-2-in-x-8-ft-PE2EHD17x3-5x97/305126558" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>2x 8-ft Solid Poplar/Birch Lattice Strips (<code>1/4" × 3/4"</code>) — <em>or 1 roll 3/4" iron-on birch edge banding</em>:</strong> Hides raw striped plywood front edges so painted dividers look like solid wood (~16 linear feet needed; trim aisle). <a class="hd-link" href="https://www.homedepot.com/s/1%2F4%20in.%20x%203%2F4%20in.%20x%208%20ft.%20wood%20lattice%20moulding" target="_blank" rel="noopener noreferrer">Lattice Strips ↗</a> <a class="hd-link" href="https://www.homedepot.com/s/3%2F4%20in.%20birch%20edge%20banding%20iron%20on" target="_blank" rel="noopener noreferrer">Iron-On Banding ↗</a></li>
-            <li><strong>12–16x Slotted L-Brackets or Figure-8 Tabletop Fasteners — <em>or 1-1/4" wood screws + 1/4" washers</em>:</strong> Fastens the solid butcher block from underneath while allowing seasonal front-to-back wood movement without splitting (hardware aisle). <a class="hd-link" href="https://www.homedepot.com/s/slotted%20angle%20bracket%20tabletop%20fastener" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>1x Low-Profile Floor-Mounted Dome Doorstop (matte black):</strong> Screws into the hardwood floor ~<code>28"–32"</code> from the North entry door hinge so the heavy door stops cleanly at ~<code>95°–100°</code> with zero hinge stress (door hardware aisle). <a class="hd-link" href="https://www.homedepot.com/p/Universal-Hardware-Dome-Floor-Stop-Matte-Black-UH41019/327056301" target="_blank" rel="noopener noreferrer">Matte Black Stop ↗</a> <a class="hd-link" href="https://www.homedepot.com/s/matte%20black%20dome%20floor%20door%20stop" target="_blank" rel="noopener noreferrer">All Options ↗</a></li>
-            <li><strong>1x Qt Zinsser BIN Shellac Primer:</strong> Seals birch plywood and trim before painting (paint aisle). <a class="hd-link" href="https://www.homedepot.com/p/Zinsser-1-qt-White-B-I-N-Shellac-Based-Interior-Primer-and-Sealer-00904/100398380" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>1x Gal Dark Forest Green Urethane Acrylic Cabinet Enamel (<code>#152c16</code>):</strong> Covers both Stage 1 &amp; Stage 2 with zero tint drift (have paint desk tint Deep Base to forest green). <em>(If buying 1 quart for Stage 1 only, snap a photo of the paint tint formula sticker for Stage 2.)</em> <a class="hd-link" href="https://www.homedepot.com/p/BEHR-1-gal-Deep-Base-Urethane-Alkyd-Satin-Enamel-Interior-Exterior-Paint-793001/300787723" target="_blank" rel="noopener noreferrer">BEHR Enamel ↗</a></li>
-            <li><strong>1x Qt Satin Polyurethane (+ optional honey stain):</strong> For 4 protective coats on both top and bottom faces of all three butcher block slabs. <a class="hd-link" href="https://www.homedepot.com/p/Varathane-1-qt-Clear-Satin-Water-Based-Interior-Shellac-Lacquer-Polyurethane-200241H/100169146" target="_blank" rel="noopener noreferrer">Water-Based Poly ↗</a> <a class="hd-link" href="https://www.homedepot.com/p/Varathane-1-qt-Clear-Satin-Oil-Based-Interior-Polyurethane-341720/305583791" target="_blank" rel="noopener noreferrer">Oil-Based (Warm Amber) ↗</a></li>
-            <li><strong>Optional — Milescraft JointMate + Dowels (~$25):</strong> Only needed if you want concealed dowel joinery; <strong>skip</strong> if you already have a pocket-hole jig or are fine using glue + hidden screws from the wall/bottom sides. <a class="hd-link" href="https://www.homedepot.com/p/Milescraft-Joint-Mate-Self-Centering-Dowel-Jig-Corner-Edge-and-Surface-Joints-1-4-in-5-16-in-3-8-in-Hardened-Steel-Bushings-1332/320065879" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-        </ul>
+        <div class="shop-list">
+            <div class="shop-row">
+                <span class="shop-qty">1×</span>
+                <div class="shop-info">
+                    <div class="shop-name">96" × 25" Unfinished Birch Butcher Block (1.5" thick)</div>
+                    <p class="shop-desc">Ripped to <code>18.5"</code> depth, cut into <code>47.25"</code> (North bench, flush with window trim) and <code>44.75"</code> (South locker bench). <em>(47.25" + 44.75" = 92.0", leaving ~4.0" margin for kerf &amp; squaring ends.)</em></p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/HARDWOOD-REFLECTIONS-8-ft-L-x-25-in-D-Unfinished-Birch-Butcher-Block-Countertop-with-Eased-Edge-BBCT1502598/300688697" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1×</span>
+                <div class="shop-info">
+                    <div class="shop-name">48" × 25" Unfinished Birch Butcher Block (1.5" thick)</div>
+                    <p class="shop-desc">Ripped to <code>18.5"</code> depth, trimmed to <code>34.0"</code> (East bench) to bridge cleanly between the North and South benchtop overhangs.</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/HARDWOOD-REFLECTIONS-4-ft-L-x-25-in-D-Unfinished-Birch-Solid-Wood-Butcher-Block-Countertop-with-Eased-Edge-BBCT1502550/300688696" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">2×</span>
+                <div class="shop-info">
+                    <div class="shop-name">3/4" Veneer-Core Birch Plywood (4×8 sheets)</div>
+                    <p class="shop-desc">For the North, East, and South lower carcasses. <em>(Uses ~1.1 sheets; save the remaining ~0.9 sheet for Stage 2—or buy 1 full sheet + a 2×4 handy panel for zero leftovers.)</em></p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Columbia-Forest-Products-3-4-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-165921/100077837" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">6×</span>
+                <div class="shop-info">
+                    <div class="shop-name">2×4×8 Kiln-Dried Prime Studs</div>
+                    <p class="shop-desc">For the three recessed <code>3.5"</code>-tall toe-kick platforms.</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/2-in-x-4-in-x-8-ft-Prime-Stud-058449/312528776" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">2×</span>
+                <div class="shop-info">
+                    <div class="shop-name">8-ft Primed 1×4 MDF Trim Boards</div>
+                    <p class="shop-desc"><em>Craftsman baseboard wrap</em>—a standard 1×4 is literally <code>3.5"</code> tall and covers the exposed 2×4 toe-kick framing (~12 linear feet needed; trim/molding aisle).</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/1-in-x-4-in-x-8-ft-Primed-MDF-Board-Common-11-16-in-x-3-1-2-in-x-8-ft-PE2EHD17x3-5x97/305126558" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">2×</span>
+                <div class="shop-info">
+                    <div class="shop-name">8-ft Solid Wood Trim Strips (<code>1/4" × 3/4"</code>) — <em>or 1 roll 25-ft iron-on birch edge tape</em></div>
+                    <p class="shop-desc">Hides raw striped plywood front edges so painted dividers look like solid wood (~16 linear feet needed; trim aisle).</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/HOUSE-OF-FARA-1-4-in-x-3-4-in-x-8-ft-WM142-Oak-Wood-Screen-Moulding-9559/203116459" target="_blank" rel="noopener noreferrer">Wood Trim <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/EDGEMATE-13-16-in-x-25-ft-Birch-Edge-Tape-657608/202843396" target="_blank" rel="noopener noreferrer">Edge Tape <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1 pk</span>
+                <div class="shop-info">
+                    <div class="shop-name">1-1/2" Zinc-Plated Corner Braces (20-Pack)</div>
+                    <p class="shop-desc">Fastens the solid butcher block from underneath (use 12–16 braces). Drill/file the front screw hole slightly oversized or pair with a <code>1/4"</code> washer so seasonal front-to-back wood movement won't split the slab.</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Everbilt-20-Pack-1-1-2-in-Zinc-Plated-Corner-Brace-Value-Pack-24477/327600917" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1×</span>
+                <div class="shop-info">
+                    <div class="shop-name">Black Dome Floor-Mounted Doorstop</div>
+                    <p class="shop-desc">Screws into the hardwood floor ~<code>28"–32"</code> from the North entry door hinge so the heavy door stops cleanly at ~<code>95°–100°</code> with zero hinge stress (fasteners included).</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Taco-Black-High-Dome-Floor-Mounted-Door-Stop-GH-DS438-BLK/333557410" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1 qt</span>
+                <div class="shop-info">
+                    <div class="shop-name">Zinsser B-I-N Shellac-Based Primer</div>
+                    <p class="shop-desc">Seals birch plywood and trim cleanly before painting (paint aisle).</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Zinsser-1-qt-White-B-I-N-Shellac-Based-Interior-Primer-and-Sealer-00904/100398380" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1 gal</span>
+                <div class="shop-info">
+                    <div class="shop-name">BEHR Urethane Alkyd Satin Enamel — Deep Base (<code>#152c16</code>)</div>
+                    <p class="shop-desc">Have the paint desk tint Deep Base to dark forest green. Covers both Stage 1 &amp; Stage 2 with zero tint drift. <em>(If buying 1 quart for Stage 1 only, snap a photo of the tint formula sticker for Stage 2.)</em></p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/BEHR-1-gal-Deep-Base-Urethane-Alkyd-Satin-Enamel-Interior-Exterior-Paint-793001/300787723" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1 qt</span>
+                <div class="shop-info">
+                    <div class="shop-name">Varathane Clear Satin Polyurethane (+ optional honey stain)</div>
+                    <p class="shop-desc">For 4 protective coats on both top and bottom faces of all three butcher block slabs (water-based stays crystal-clear; oil-based adds warm honey-amber depth).</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Varathane-1-qt-Clear-Satin-Water-Based-Interior-Shellac-Lacquer-Polyurethane-200241H/100169146" target="_blank" rel="noopener noreferrer">Water-Based <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/Varathane-1-qt-Clear-Satin-Oil-Based-Interior-Polyurethane-341720/305583791" target="_blank" rel="noopener noreferrer">Oil-Based <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty shop-qty-opt">Opt.</span>
+                <div class="shop-info">
+                    <div class="shop-name">Milescraft Joint Mate Self-Centering Dowel Jig</div>
+                    <p class="shop-desc">Only needed if you want concealed dowel joinery; <strong>skip</strong> if you already have a pocket-hole jig or prefer glue + hidden screws from the wall/bottom sides.</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Milescraft-Joint-Mate-Self-Centering-Dowel-Jig-Corner-Edge-and-Surface-Joints-1-4-in-5-16-in-3-8-in-Hardened-Steel-Bushings-1332/320065879" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+        </div>
     </div>
 
     <div class="step-section">
@@ -1145,13 +1405,59 @@
                 <span class="badge badge-time">Est. ~$171</span>
             </div>
         </div>
-        <ul>
-            <li><strong>1x Sheet of 3/4" Veneer-Core Birch Plywood (4×8):</strong> Combines with your saved Stage 1 offcut for the 5 locker uprights (<code>72" H</code>), roof, upper cubby shelf, 8 arched valances, and top/bottom cleats. <em>(Buy 2 sheets if you didn't save Stage 1 offcuts.)</em> <a class="hd-link" href="https://www.homedepot.com/p/Columbia-Forest-Products-3-4-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-165921/100077837" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>1x Sheet of 1/4" Beadboard Plywood Panel (4×8):</strong> Cut to <code>44.75" W × 72.0" H</code> (starts cleanly right on top of the finished South benchtop, with a rectangular access cutout in Bay 1 for the electrical box). <a class="hd-link" href="https://www.homedepot.com/p/1-4-in-x-4-ft-x-8-ft-MDF-Beadboard-Panel-130930/203697665" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>5x 8-ft Solid Poplar/Birch Lattice Strips (<code>1/4" × 3/4"</code>) — <em>or 1 roll 3/4" iron-on edge banding</em>:</strong> Covers the front plywood edges of the 5 tall uprights, roof, cubby shelf, and arched valances (~38 linear feet total). <a class="hd-link" href="https://www.homedepot.com/s/1%2F4%20in.%20x%203%2F4%20in.%20x%208%20ft.%20wood%20lattice%20moulding" target="_blank" rel="noopener noreferrer">Lattice Strips ↗</a> <a class="hd-link" href="https://www.homedepot.com/s/3%2F4%20in.%20birch%20edge%20banding%20iron%20on" target="_blank" rel="noopener noreferrer">Iron-On Banding ↗</a></li>
-            <li><strong>8x Warm Metallic Bronze Double Coat Hooks:</strong> Mounted 2 per bay at staggered heights/depths (hardware aisle). <a class="hd-link" href="https://www.homedepot.com/p/Onward-3-3-8-in-86-mm-Oil-Rubbed-Bronze-Heavy-Duty-Wall-Mount-Coat-Hook-235ORBV/202200798" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>1x Box 3" to 3-1/2" GRK Washer-Head Cabinet Screws:</strong> Anchors the top (<code>3"</code>) and bottom (<code>2"</code>) plywood cleats straight into South wall studs. <em>(Reuses leftover primer &amp; forest green paint from Stage 1.)</em> <a class="hd-link" href="https://www.homedepot.com/p/GRK-Fasteners-8-x-3-1-8-in-Star-Drive-Low-Profile-Washer-Head-Cabinet-Wood-Screw-50-per-Pack-114083/203556498" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-        </ul>
+        <div class="shop-list">
+            <div class="shop-row">
+                <span class="shop-qty">1×</span>
+                <div class="shop-info">
+                    <div class="shop-name">3/4" Veneer-Core Birch Plywood (4×8 sheet)</div>
+                    <p class="shop-desc">Combines with your saved Stage 1 offcut for the 5 locker uprights (<code>72" H</code>), roof, upper cubby shelf, 8 arched valances, and top/bottom cleats. <em>(Buy 2 sheets if you didn't save Stage 1 offcuts.)</em></p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Columbia-Forest-Products-3-4-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-165921/100077837" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1×</span>
+                <div class="shop-info">
+                    <div class="shop-name">1/4" White MDF Beadboard Wainscot Panel (4×8 sheet)</div>
+                    <p class="shop-desc">Cut to <code>44.75" W × 72.0" H</code>—starts cleanly right on top of the finished South benchtop, with a rectangular access cutout in Bay 1 for the electrical box.</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/1-4-in-x-48-in-x-96-in-MDF-Wainscot-Panel-130930/204680023" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">5×</span>
+                <div class="shop-info">
+                    <div class="shop-name">8-ft Solid Wood Trim Strips (<code>1/4" × 3/4"</code>) — <em>or 2 rolls 25-ft iron-on birch edge tape</em></div>
+                    <p class="shop-desc">Covers the front plywood edges of the 5 tall uprights, roof, cubby shelf, and arched valances (~38 linear feet total).</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/HOUSE-OF-FARA-1-4-in-x-3-4-in-x-8-ft-WM142-Oak-Wood-Screen-Moulding-9559/203116459" target="_blank" rel="noopener noreferrer">Wood Trim <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/EDGEMATE-13-16-in-x-25-ft-Birch-Edge-Tape-657608/202843396" target="_blank" rel="noopener noreferrer">Edge Tape <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">8×</span>
+                <div class="shop-info">
+                    <div class="shop-name">Oil-Rubbed Bronze Heavy-Duty Wall-Mount Coat Hooks</div>
+                    <p class="shop-desc">Mounted 2 per bay at staggered heights/depths (<code>57.5"</code> left / <code>54.5"</code> right; hardware aisle).</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Onward-3-3-8-in-86-mm-Oil-Rubbed-Bronze-Heavy-Duty-Wall-Mount-Coat-Hook-235ORBV/202200798" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1 box</span>
+                <div class="shop-info">
+                    <div class="shop-name">GRK #8 × 3-1/8" Washer-Head Cabinet Screws (50-Pack)</div>
+                    <p class="shop-desc">Anchors the top (<code>3"</code>) and bottom (<code>2"</code>) plywood cleats straight into South wall studs. <em>(Reuses leftover primer &amp; forest green paint from Stage 1.)</em></p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/GRK-Fasteners-8-x-3-1-8-in-Star-Drive-Low-Profile-Washer-Head-Cabinet-Wood-Screw-50-per-Pack-114083/203556498" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+        </div>
     </div>
 
     <div class="step-section">
@@ -1162,20 +1468,56 @@
                 <span class="badge badge-time">Est. ~$165</span>
             </div>
         </div>
-        <ul>
-            <li><strong>3x Sheets of 1/2" Veneer-Core Birch Plywood (4×8):</strong> Batch-cut all 15 bins in one production run: <a class="hd-link" href="https://www.homedepot.com/p/Columbia-Forest-Products-1-2-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-833185/100020218" target="_blank" rel="noopener noreferrer">Home Depot ↗</a>
-                <ul>
-                    <li><strong>4x Top Cubby Bins:</strong> <code>9.25" W × 17" D × 10" H</code></li>
-                    <li><strong>4x Seat Bins:</strong> <code>9.25" W × 17" D × 8" H</code></li>
-                    <li><strong>2x Lower Locker Bins:</strong> <code>11.0" W × 17" D × 10" H</code></li>
-                    <li><strong>2x North Bench Bins:</strong> <code>12.5" W × 17" D × 10" H</code></li>
-                    <li><strong>3x East Bench Bins:</strong> <code>9.5" W × 17" D × 10" H</code></li>
-                </ul>
-            </li>
-            <li><strong>1x Qt Dark Charcoal Cabinet Paint</strong> <em>(or clear satin polyurethane for warm birch contrast)</em>. <a class="hd-link" href="https://www.homedepot.com/s/behr%20urethane%20alkyd%20satin%20enamel%201%20qt%20deep%20base" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-            <li><strong>1x Pack 1" Brad Nails + Wood Glue:</strong> For quick, square box assembly. <a class="hd-link" href="https://www.homedepot.com/s/1%20in.%2018-gauge%20brad%20nails" target="_blank" rel="noopener noreferrer">Brad Nails ↗</a> <a class="hd-link" href="https://www.homedepot.com/s/titebond%20ii%20wood%20glue" target="_blank" rel="noopener noreferrer">Wood Glue ↗</a></li>
-            <li><strong>1x Multi-Pack Thin Self-Adhesive Felt Pads (60+ pads):</strong> 4 pads under every bin so they glide smoothly without wearing painted shelves. <a class="hd-link" href="https://www.homedepot.com/p/Everbilt-1-in-Beige-Round-Felt-Heavy-Duty-Self-Adhesive-Furniture-Pads-96-Pack-49882/203661109" target="_blank" rel="noopener noreferrer">Home Depot ↗</a></li>
-        </ul>
+        <div class="shop-list">
+            <div class="shop-row">
+                <span class="shop-qty">3×</span>
+                <div class="shop-info">
+                    <div class="shop-name">1/2" Veneer-Core Birch Plywood (4×8 sheets)</div>
+                    <p class="shop-desc">Batch-cut all 15 custom storage bins in one production run:</p>
+                    <div class="bin-spec-grid">
+                        <div class="bin-spec-item"><strong>4× Top Cubby Bins</strong> <code>9.25" W × 17" D × 10" H</code></div>
+                        <div class="bin-spec-item"><strong>4× Seat Bins</strong> <code>9.25" W × 17" D × 8" H</code></div>
+                        <div class="bin-spec-item"><strong>2× Lower Locker Bins</strong> <code>11.0" W × 17" D × 10" H</code></div>
+                        <div class="bin-spec-item"><strong>2× North Bench Bins</strong> <code>12.5" W × 17" D × 10" H</code></div>
+                        <div class="bin-spec-item"><strong>3× East Bench Bins</strong> <code>9.5" W × 17" D × 10" H</code></div>
+                    </div>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Columbia-Forest-Products-1-2-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-833185/100020218" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1 qt</span>
+                <div class="shop-info">
+                    <div class="shop-name">BEHR Urethane Alkyd Satin Enamel — Deep Base (Dark Charcoal)</div>
+                    <p class="shop-desc">Have the paint desk tint Deep Base to dark charcoal—or skip paint and seal with leftover clear satin polyurethane for warm birch contrast.</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/BEHR-1-qt-Deep-Base-Urethane-Alkyd-Satin-Enamel-Interior-Exterior-Paint-793004/300787750" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1 ea</span>
+                <div class="shop-info">
+                    <div class="shop-name">1" 18-Gauge Brad Nails (1000-Pack) + Titebond II Wood Glue (16 oz)</div>
+                    <p class="shop-desc">For fast, square rabbet or butt-joint bin assembly.</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/1-in-x-18-Gauge-Electrogalvanized-Brad-Nails-1000-per-Box-GRF181M/320715706" target="_blank" rel="noopener noreferrer">Brad Nails <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/Titebond-II-16-oz-Premium-Wood-Glue-5004/100144210" target="_blank" rel="noopener noreferrer">Wood Glue <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="shop-row">
+                <span class="shop-qty">1 pk</span>
+                <div class="shop-info">
+                    <div class="shop-name">1" Round Self-Adhesive Felt Pads (96-Pack)</div>
+                    <p class="shop-desc">4 pads under every bin (60 pads total) so they glide smoothly without scuffing painted shelves.</p>
+                </div>
+                <div class="shop-actions">
+                    <a class="hd-link" href="https://www.homedepot.com/p/Everbilt-1-in-Beige-Round-Felt-Heavy-Duty-Self-Adhesive-Furniture-Pads-96-Pack-49882/203661109" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                </div>
+            </div>
+        </div>
     </div>
 
     <h2>4. Three-Stage Build Timeline &amp; Step-by-Step Checklist</h2>
