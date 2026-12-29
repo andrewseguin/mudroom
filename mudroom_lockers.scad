@@ -26,7 +26,7 @@ north_door_from_east    = 53;
 north_door_width        = 36;
 north_door_height       = 80;
 north_door_thickness    = 1.75;
-north_door_trim_width   = 4;
+north_door_trim_width   = 3.5; // Measured casing: 49.25" to 52.75"
 north_door_trim_thick   = 0.75;
 north_door_swing_angle  = 0; // 0 = closed, 90 = open inward
 north_door_hinge_east   = true;
@@ -37,7 +37,7 @@ south_door_from_east    = 50;
 south_door_width        = 36;
 south_door_height       = 80;
 south_door_thickness    = 1.75;
-south_door_trim_width   = 4;
+south_door_trim_width   = 3.625; // Measured casing: 46.25" to 49.875"
 south_door_trim_thick   = 0.75;
 south_door_swing_angle  = 90; // Open outward
 south_door_hinge_east   = false; // Hinged on the West side
@@ -429,19 +429,19 @@ module room_base_platforms() {
         }
     }
 
-    // 2. North Bench Platform (North-East wall)
+    // 2. North Bench Platform (North-East wall, 47.25" flush with window trim)
     if (show_benches) {
         color(color_platform)
-        translate([59, east_wall_length - bench_depth + toe_kick_recess, 0])
-            cube([49, bench_depth - toe_kick_recess, base_platform_height]);
+        translate([60.75, east_wall_length - bench_depth + toe_kick_recess, 0])
+            cube([47.25, bench_depth - toe_kick_recess, base_platform_height]);
             
         if (show_baseboard_wrap) {
             // Front baseboard facing South (Y-minus)
-            translate([59, east_wall_length - bench_depth + toe_kick_recess - baseboard_thickness, 0])
-                craftsman_baseboard(49, base_platform_height, baseboard_thickness);
+            translate([60.75, east_wall_length - bench_depth + toe_kick_recess - baseboard_thickness, 0])
+                craftsman_baseboard(47.25, base_platform_height, baseboard_thickness);
                 
             // Left exposed side baseboard return facing West (X-minus)
-            translate([59 - baseboard_thickness, east_wall_length - bench_depth + toe_kick_recess - baseboard_thickness, 0])
+            translate([60.75 - baseboard_thickness, east_wall_length - bench_depth + toe_kick_recess - baseboard_thickness, 0])
                 rotate([0, 0, 90])
                 craftsman_baseboard(bench_depth - toe_kick_recess + baseboard_thickness, base_platform_height, baseboard_thickness);
         }
@@ -605,26 +605,26 @@ module mudroom_benches() {
     y_pos_1 = 18 + east_bay_w + plywood_thickness/2;
     y_pos_2 = 18 + 2 * east_bay_w + 1.5 * plywood_thickness;
 
-    // 1. North Wall Bench (X: 59 to 108, Y: 53 to 71)
+    // 1. North Wall Bench (X: 60.75 to 108, Y: 53 to 71; 47.25" flush with window trim)
     // Wood bench top (butts into East wall corner at world Z = 18", with 0.5" front overhang)
     color(color_bench_top)
-    translate([59, east_wall_length - bench_depth - bench_overhang, bench_height - bench_top_thickness])
-        cube([49, bench_depth + bench_overhang, bench_top_thickness]);
+    translate([60.75, east_wall_length - bench_depth - bench_overhang, bench_height - bench_top_thickness])
+        cube([47.25, bench_depth + bench_overhang, bench_top_thickness]);
         
     // North bench carcass (rests on base platform at Z = base_platform_height)
     color(color_cabinet) {
-        // Left support panel (set back due to miter door clearance)
-        translate([59, east_wall_length - bench_depth, base_platform_height])
+        // Left support panel (2.0" clear of 49.25" door trim casing)
+        translate([60.75, east_wall_length - bench_depth, base_platform_height])
             cube([plywood_thickness, bench_depth, bench_height - base_platform_height - bench_top_thickness]);
             
-        // Middle divider (bisects the visible floor opening: X from 59 to 90)
+        // Middle divider (bisects the visible floor opening: X from 60.75 to 90)
         color(color_cabinet)
-        translate([74.5 - plywood_thickness/2, east_wall_length - bench_depth, base_platform_height])
+        translate([75.375 - plywood_thickness/2, east_wall_length - bench_depth, base_platform_height])
             cube([plywood_thickness, bench_depth - 0.5, bench_height - base_platform_height - bench_top_thickness]);
             
         // Cabinet bottom shelf (resting on platform, runs all the way to East wall)
-        translate([59 + plywood_thickness, east_wall_length - bench_depth, base_platform_height])
-            cube([108 - (59 + plywood_thickness), bench_depth, plywood_thickness]);
+        translate([60.75 + plywood_thickness, east_wall_length - bench_depth, base_platform_height])
+            cube([108 - (60.75 + plywood_thickness), bench_depth, plywood_thickness]);
     }
     
     // 2. East Wall Bench (X: 90 to 108, Y: 18 to 53)
@@ -666,16 +666,16 @@ module mudroom_benches() {
     // 4. Baskets inside benches (if toggled on)
     if (show_baskets) {
         // North Bench Baskets
-        // Left compartment: X = 59.75 to 74.125 (width 14.375"). Hand facing South (Y-minus).
-        basket_n1_w = 13.0;
+        // Left compartment: X = 61.5 to 75.0 (width 13.5"). Hand facing South (Y-minus).
+        basket_n1_w = 12.5;
         basket_n_d  = bench_depth - 1.0; // 17"
-        translate([59.75 + basket_n1_w + (14.375 - basket_n1_w)/2, east_wall_length - bench_depth + 0.5 + basket_n_d, base_platform_height + plywood_thickness])
+        translate([61.5 + basket_n1_w + (13.5 - basket_n1_w)/2, east_wall_length - bench_depth + 0.5 + basket_n_d, base_platform_height + plywood_thickness])
             rotate([0, 0, 180])
             basket_unit(basket_n1_w, basket_n_d, 10);
             
-        // Right visible compartment: X = 74.875 to 90 (width 15.125"). Hand facing South (Y-minus).
-        basket_n2_w = 13.5;
-        translate([74.875 + basket_n2_w + (15.125 - basket_n2_w)/2, east_wall_length - bench_depth + 0.5 + basket_n_d, base_platform_height + plywood_thickness])
+        // Right visible compartment: X = 75.75 to 90 (width 14.25"). Hand facing South (Y-minus).
+        basket_n2_w = 12.5;
+        translate([75.75 + basket_n2_w + (14.25 - basket_n2_w)/2, east_wall_length - bench_depth + 0.5 + basket_n_d, base_platform_height + plywood_thickness])
             rotate([0, 0, 180])
             basket_unit(basket_n2_w, basket_n_d, 10);
             

@@ -694,34 +694,34 @@
                     <line x1="112.8" y1="68" x2="215.4" y2="68" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
                     <!-- 36" North Door -->
                     <line x1="215.4" y1="68" x2="409.8" y2="68" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
-                    <!-- 4" Gap -->
-                    <line x1="409.8" y1="68" x2="431.4" y2="68"/>
-                    <!-- 49" North Bench -->
-                    <line x1="431.4" y1="68" x2="696" y2="68" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
+                    <!-- 5.75" Gap to hinge (2.0" clear of 3.5" casing) -->
+                    <line x1="409.8" y1="68" x2="440.85" y2="68"/>
+                    <!-- 47.25" North Bench -->
+                    <line x1="440.85" y1="68" x2="696" y2="68" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)"/>
                     <!-- Extension lines -->
                     <line x1="112.8" y1="60" x2="112.8" y2="88" stroke="#c0c7c3"/>
                     <line x1="215.4" y1="60" x2="215.4" y2="88" stroke="#c0c7c3"/>
                     <line x1="409.8" y1="60" x2="409.8" y2="88" stroke="#c0c7c3"/>
-                    <line x1="431.4" y1="60" x2="431.4" y2="88" stroke="#c0c7c3"/>
+                    <line x1="440.85" y1="60" x2="440.85" y2="88" stroke="#c0c7c3"/>
                     <line x1="696" y1="60" x2="696" y2="88" stroke="#c0c7c3"/>
                 </g>
                 <g font-size="11" fill="#2c3531" text-anchor="middle">
                     <text x="164.1" y="62" font-weight="600">19"</text>
                     <text x="164.1" y="81" font-size="9.5" fill="#6b726e">Walkway</text>
                     <text x="312.6" y="62" font-weight="600">36" Entry Door</text>
-                    <text x="420.6" y="62" font-size="9.5" font-weight="600" fill="#a35b1c">4"</text>
-                    <text x="563.7" y="62" font-weight="700" fill="#152c16">49.0" North Bench Base</text>
-                    <text x="563.7" y="81" font-size="9.5" fill="#4f6d82">42" North Window centered in 53" wall</text>
+                    <text x="425.3" y="62" font-size="9.5" font-weight="600" fill="#a35b1c">5.75"</text>
+                    <text x="568.4" y="62" font-weight="700" fill="#152c16">47.25" North Bench Base</text>
+                    <text x="568.4" y="81" font-size="9.5" fill="#4f6d82">Flush with 47.25" window trim &bull; 2.0" clear of door trim</text>
                 </g>
 
                 <!-- Walls (4.5" thick = 24.3px) -->
                 <!-- North Wall segments -->
                 <rect x="112.8" y="91.7" width="102.6" height="24.3" fill="url(#wall-hatch)" stroke="#4f5753" stroke-width="1.4"/>
                 <rect x="409.8" y="91.7" width="310.5" height="24.3" fill="url(#wall-hatch)" stroke="#4f5753" stroke-width="1.4"/>
-                <!-- North Window (42" centered in 53" -> 5.5" to 47.5" from East: x=439.5 to 666.3) -->
-                <rect x="439.5" y="91.7" width="226.8" height="24.3" fill="#e6f3fa" stroke="#4f7ea1" stroke-width="1.4"/>
-                <line x1="439.5" y1="101" x2="666.3" y2="101" stroke="#4f7ea1" stroke-width="1"/>
-                <line x1="439.5" y1="106.5" x2="666.3" y2="106.5" stroke="#4f7ea1" stroke-width="1"/>
+                <!-- North Window (outer trim ends at 47.25" -> x=440.85 to 666.3) -->
+                <rect x="440.85" y="91.7" width="225.45" height="24.3" fill="#e6f3fa" stroke="#4f7ea1" stroke-width="1.4"/>
+                <line x1="440.85" y1="101" x2="666.3" y2="101" stroke="#4f7ea1" stroke-width="1"/>
+                <line x1="440.85" y1="106.5" x2="666.3" y2="106.5" stroke="#4f7ea1" stroke-width="1"/>
 
                 <!-- East Wall (Right) -->
                 <rect x="696" y="116" width="24.3" height="383.4" fill="url(#wall-hatch)" stroke="#4f5753" stroke-width="1.4"/>
@@ -742,21 +742,23 @@
                 <path d="M 215.4 116 A 194.4 194.4 0 0 0 409.8 310.4" fill="none" stroke="#c27429" stroke-width="1.5" stroke-dasharray="6,4"/>
                 <!-- Door leaf (shown at 90 deg inward) -->
                 <rect x="405.5" y="116" width="8.5" height="194.4" fill="#c99c6e" stroke="#7c5228" stroke-width="1.2" rx="1"/>
-                <text x="325" y="218" text-anchor="middle" font-size="10.5" font-weight="600" fill="#9a5514">Inward Door Swing</text>
-                <text x="325" y="232" text-anchor="middle" font-size="9.5" fill="#9a5514">(Add hinge-pin doorstop)</text>
+                <!-- Floor-mounted dome doorstop marker -->
+                <circle cx="421" cy="288" r="4" fill="#9a5514" stroke="#ffffff" stroke-width="1.2"/>
+                <text x="328" y="206" text-anchor="middle" font-size="10.5" font-weight="600" fill="#9a5514">Inward Door Swing (~107° max)</text>
+                <text x="328" y="220" text-anchor="middle" font-size="9.5" fill="#9a5514">(Use floor-mounted dome stop)</text>
 
                 <!-- South Doorway Open Passage Indicator -->
                 <line x1="231.6" y1="499.4" x2="426" y2="499.4" stroke="#9aa39e" stroke-width="1" stroke-dasharray="4,4"/>
                 <text x="328.8" y="486" text-anchor="middle" font-size="10" font-weight="600" fill="#5e6763">Open Doorway to Sink / Laundry Room</text>
 
                 <!-- U-SHAPED BUILT-IN BENCHTOPS (18.5" deep honey butcher block) -->
-                <!-- 1. North Bench Top (49.0" x 18.5") -->
-                <rect x="431.4" y="116" width="264.6" height="99.9" fill="#e6c499" stroke="#a6753f" stroke-width="1.6"/>
+                <!-- 1. North Bench Top (47.25" x 18.5") -->
+                <rect x="440.85" y="116" width="255.15" height="99.9" fill="#e6c499" stroke="#a6753f" stroke-width="1.6"/>
                 <!-- North Bench 2-bin base outline (dashed) -->
-                <line x1="431.4" y1="213.2" x2="598.8" y2="213.2" stroke="#152c16" stroke-width="1" stroke-dasharray="3,3" opacity="0.5"/>
-                <line x1="515.1" y1="116" x2="515.1" y2="213.2" stroke="#a6753f" stroke-width="1" stroke-dasharray="3,3" opacity="0.65"/>
-                <text x="563.7" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#3e2a14">North Bench</text>
-                <text x="563.7" y="176" text-anchor="middle" font-size="10" fill="#5e4324">49.0" × 18.5" top &bull; 2 bins under</text>
+                <line x1="440.85" y1="213.2" x2="598.8" y2="213.2" stroke="#152c16" stroke-width="1" stroke-dasharray="3,3" opacity="0.5"/>
+                <line x1="519.8" y1="116" x2="519.8" y2="213.2" stroke="#a6753f" stroke-width="1" stroke-dasharray="3,3" opacity="0.65"/>
+                <text x="568.4" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#3e2a14">North Bench</text>
+                <text x="568.4" y="176" text-anchor="middle" font-size="10" fill="#5e4324">47.25" × 18.5" top &bull; 2 bins under</text>
 
                 <!-- 2. East Bench Top (34.0" x 18.5", fits cleanly between North & South tops) -->
                 <rect x="596.1" y="215.9" width="99.9" height="183.6" fill="#e6c499" stroke="#a6753f" stroke-width="1.6"/>
@@ -778,6 +780,8 @@
                     <rect x="577.2" y="405" width="55.35" height="91.5" rx="1.5"/>
                     <rect x="636.6" y="405" width="55.35" height="91.5" rx="1.5"/>
                 </g>
+                <!-- Electrical box marker on South wall inside Bay 1 (39.5"-42.5" -> x=466.5 to 482.7) -->
+                <rect x="466.5" y="492" width="16.2" height="7" fill="#f5b041" stroke="#7e5109" stroke-width="0.8" rx="1"/>
                 <g font-size="9.5" font-weight="600" fill="#dce8de" text-anchor="middle">
                     <text x="486.1" y="434">Bay 1</text>
                     <text x="545.5" y="434">Bay 2</text>
@@ -838,7 +842,7 @@
                     <text x="328.8" y="547" font-weight="600">36" Open Walkway</text>
                     <text x="440.2" y="547" font-size="9.5" font-weight="600" fill="#a35b1c">5.25"</text>
                     <text x="575.2" y="547" font-weight="700" fill="#152c16">44.75" Locker Base</text>
-                    <text x="575.2" y="568" font-size="9.5" fill="#6b726e">1.25" clear of 4" door casing</text>
+                    <text x="575.2" y="568" font-size="9.5" fill="#6b726e">1.50" clear of 3-5/8" door casing &bull; Bay 1 elec. access</text>
                 </g>
 
                 <!-- Bottom Datum Ruler (South Wall) -->
@@ -861,7 +865,8 @@
             <span class="legend-item"><span class="legend-swatch" style="background:#e6c499;border-color:#a6753f;"></span>Honey Butcher Block (18.5" D, 18" H)</span>
             <span class="legend-item"><span class="legend-swatch" style="background:#152c16;"></span>Forest Green Upper Lockers (90" H)</span>
             <span class="legend-item"><span class="legend-swatch" style="background:#e6f3fa;border-color:#4f7ea1;"></span>Windows (42" W)</span>
-            <span class="legend-item"><span class="legend-swatch" style="background:rgba(217,119,6,0.18);border-color:#c27429;"></span>Inward Door Swing Clearance</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:rgba(217,119,6,0.18);border-color:#c27429;"></span>Inward Door Swing &amp; Floor Stop</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#f5b041;border-color:#7e5109;"></span>Bay 1 Electrical Box (39.5"–42.5")</span>
         </div>
     </div>
 
@@ -872,7 +877,7 @@
             <div class="blueprint-scale">Facing South &bull; East Corner (0") on Left &bull; Ceiling 108" (9 ft)</div>
         </div>
         <div class="blueprint-svg-wrap">
-            <svg class="blueprint-svg" viewBox="0 0 890 480" role="img" aria-label="True-to-scale front elevation of the South wall showing the 90 inch tall 4-bay forest green locker unit, 18 inch benchtop, 3.5 inch toe-kick, staggered bronze hooks, and 80 inch doorway">
+            <svg class="blueprint-svg" viewBox="0 0 890 480" role="img" aria-label="True-to-scale front elevation of the South wall showing the 90 inch tall 4-bay forest green locker unit, 18 inch benchtop, 3.5 inch toe-kick, staggered bronze hooks, Bay 1 electrical box access, and 80 inch doorway">
                 <!-- Room background (108" wide x 108" tall at 3.8px/in: x=68 to 478.4, y=28 to 438.4) -->
                 <rect x="68" y="28" width="410.4" height="410.4" fill="#f7f7f4" stroke="#b9beb9" stroke-width="1.2"/>
                 <!-- Floor line -->
@@ -887,8 +892,8 @@
                 <line x1="68" y1="324.4" x2="510" y2="324.4" stroke="#4f7ea1" stroke-width="1" stroke-dasharray="5,4" opacity="0.65"/>
 
                 <!-- SOUTH DOORWAY (50" to 86" -> x=258 to 394.8, height 80" -> y=134.4 to 438.4) -->
-                <!-- 4" White Casing Trim (15.2px) -->
-                <rect x="242.8" y="119.2" width="167.2" height="319.2" fill="#ffffff" stroke="#c5cac6" stroke-width="1.2"/>
+                <!-- 3-5/8" White Casing Trim (13.8px -> x=244.2 to 408.6, leaving 1.50" reveal to 44.75" locker) -->
+                <rect x="244.2" y="120.6" width="164.4" height="317.8" fill="#ffffff" stroke="#c5cac6" stroke-width="1.2"/>
                 <!-- Doorway Opening -->
                 <rect x="258" y="134.4" width="136.8" height="304" fill="#eef3ee" stroke="#9ea6a1" stroke-width="1.2"/>
                 <text x="326.4" y="280" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4f5753">South Doorway</text>
@@ -916,25 +921,25 @@
                 <!-- 4 Locker Bays (each 10.25" = 38.95px wide, dividers 2.85px): x starts at 70.85, 112.65, 154.45, 196.25 -->
                 <!-- Upper Cubbies (78" to 89.25" -> y=99.3 to 142.0) with soft arches & charcoal bins -->
                 <g>
-                    <!-- Bay 1 Upper -->
+                    <!-- Bay 4 (East) Upper -->
                     <rect x="70.85" y="99.3" width="38.95" height="42.7" fill="#0b170c"/>
                     <rect x="73.3" y="107.5" width="34" height="34" fill="#404447" rx="1"/>
                     <rect x="85" y="115" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
                     <path d="M 70.85 99.3 H 109.8 V 112 Q 90.3 100.5 70.85 112 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.6"/>
 
-                    <!-- Bay 2 Upper -->
+                    <!-- Bay 3 Upper -->
                     <rect x="112.65" y="99.3" width="38.95" height="42.7" fill="#0b170c"/>
                     <rect x="115.1" y="107.5" width="34" height="34" fill="#404447" rx="1"/>
                     <rect x="126.8" y="115" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
                     <path d="M 112.65 99.3 H 151.6 V 112 Q 132.1 100.5 112.65 112 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.6"/>
 
-                    <!-- Bay 3 Upper -->
+                    <!-- Bay 2 Upper -->
                     <rect x="154.45" y="99.3" width="38.95" height="42.7" fill="#0b170c"/>
                     <rect x="156.9" y="107.5" width="34" height="34" fill="#404447" rx="1"/>
                     <rect x="168.6" y="115" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
                     <path d="M 154.45 99.3 H 193.4 V 112 Q 173.9 100.5 154.45 112 Z" fill="#1c3c1e" stroke="#2f5632" stroke-width="0.6"/>
 
-                    <!-- Bay 4 Upper -->
+                    <!-- Bay 1 (Doorway side) Upper -->
                     <rect x="196.25" y="99.3" width="38.95" height="42.7" fill="#0b170c"/>
                     <rect x="198.7" y="107.5" width="34" height="34" fill="#404447" rx="1"/>
                     <rect x="210.4" y="115" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
@@ -963,6 +968,9 @@
                         <circle cx="201.4" cy="219.9" r="2.6"/><circle cx="229.9" cy="231.3" r="2.6"/>
                     </g>
 
+                    <!-- Bay 1 Electrical Box Access Cutout (39.5"-42.5" -> x=218.1 to 229.5, ~44"-48" H -> y=256 to 272) -->
+                    <rect x="217.5" y="255" width="12.5" height="17" fill="rgba(245, 176, 65, 0.25)" stroke="#f5b041" stroke-width="1.2" stroke-dasharray="2,1.5" rx="1"/>
+
                     <!-- 4 Seat-Level Charcoal Bins (8" tall = 30.4px -> y=339.6 to 370.0) -->
                     <rect x="73.3" y="339.6" width="34" height="30" fill="#404447" rx="1"/>
                     <rect x="85" y="347" width="10.5" height="4" fill="#1c1e1f" rx="1"/>
@@ -975,9 +983,9 @@
                 </g>
 
                 <!-- Horizontal Clearance Highlight between Locker & Doorway Casing -->
-                <line x1="238.05" y1="88" x2="242.8" y2="88" stroke="#a35b1c" stroke-width="2"/>
-                <rect x="213" y="75" width="55" height="12" rx="3" fill="#f7f7f4"/>
-                <text x="240.4" y="84" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a35b1c">1.25" clear</text>
+                <line x1="238.05" y1="88" x2="244.2" y2="88" stroke="#a35b1c" stroke-width="2"/>
+                <rect x="213" y="75" width="57" height="12" rx="3" fill="#f7f7f4"/>
+                <text x="241.1" y="84" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a35b1c">1.50" clear</text>
 
                 <!-- RIGHT-SIDE VERTICAL ELEVATION LEADER SCHEDULE -->
                 <g stroke="#8e9893" stroke-width="1" stroke-dasharray="3,3">
@@ -989,6 +997,8 @@
                     <line x1="394.8" y1="134.4" x2="510" y2="134.4"/>
                     <!-- 56" Hooks -->
                     <line x1="235.2" y1="225.6" x2="510" y2="225.6" stroke="#b38042"/>
+                    <!-- Bay 1 Electrical Access (~46") -->
+                    <line x1="230" y1="263.5" x2="510" y2="263.5" stroke="#d48a1c"/>
                     <!-- 18" Benchtop -->
                     <line x1="238.05" y1="370" x2="510" y2="370" stroke="#996b38"/>
                     <!-- 3.5" Toe-kick -->
@@ -1007,10 +1017,13 @@
                     <text x="572" y="100" fill="#152c16" font-weight="600">Locker Unit Top (12" upper cubbies)</text>
 
                     <text x="518" y="138" font-weight="700" fill="#3a443f">80.0"</text>
-                    <text x="572" y="138" fill="#5e6763">South Doorway Opening (+ 4" trim casing)</text>
+                    <text x="572" y="138" fill="#5e6763">South Doorway Opening (+ 3-5/8" casing)</text>
 
                     <text x="518" y="229" font-weight="700" fill="#9a692b">56.0"</text>
                     <text x="572" y="229" fill="#5e4324">Staggered Bronze Hooks (57.5" L / 54.5" R)</text>
+
+                    <text x="518" y="267" font-weight="700" fill="#b36d0d">Elec.</text>
+                    <text x="572" y="267" fill="#7e5109">Bay 1 Access Cutout (39.5"–42.5" from East)</text>
 
                     <text x="518" y="328" font-weight="700" fill="#4f7ea1">30.0"</text>
                     <text x="572" y="328" fill="#4f7ea1">East Window Sill (12" above benchtop)</text>
@@ -1051,7 +1064,7 @@
         <div class="spec-card">
             <div class="spec-value">10.25"</div>
             <div class="spec-label">Locker Bay Width</div>
-            <div class="spec-note">4 individual bays (44.75" overall) staying 1.25" clear of South doorway trim.</div>
+            <div class="spec-note">4 individual bays (44.75" overall) staying 1.50" clear of South doorway trim.</div>
         </div>
         <div class="spec-card">
             <div class="spec-value">56.0"</div>
@@ -1081,19 +1094,19 @@
             </div>
         </div>
         <ul>
-            <li><strong>1x 96" × 25" Unfinished Birch/Maple Butcher Block (1.5" thick):</strong> Ripped to <code>18.5"</code> depth, cut into <code>49.0"</code> (North bench) and <code>44.75"</code> (South locker bench). <em>(49.0" + 44.75" = 93.75", leaving ~2.0" margin after saw kerf.)</em></li>
+            <li><strong>1x 96" × 25" Unfinished Birch/Maple Butcher Block (1.5" thick):</strong> Ripped to <code>18.5"</code> depth, cut into <code>47.25"</code> (North bench, flush with window trim) and <code>44.75"</code> (South locker bench). <em>(47.25" + 44.75" = 92.0", leaving a generous ~4.0" margin for saw kerf &amp; squaring factory ends.)</em></li>
             <li><strong>1x 48" (or 50") × 25" Unfinished Birch/Maple Butcher Block (1.5" thick):</strong> Ripped to <code>18.5"</code> depth, trimmed to <code>34.0"</code> (East bench) to fit cleanly between the North and South benchtop overhangs.</li>
             <li><strong>2x Sheets of 3/4" Veneer-Core Birch Plywood (4×8):</strong> For the North, East, and South lower carcasses. <em>(Uses ~1.1 sheets; keep the leftover ~0.9 sheet for Stage 2—or buy 1 full sheet + one 2×4 handy panel if you prefer zero leftovers.)</em></li>
             <li><strong>2x Sheets of 1/2" Veneer-Core Birch Plywood (4×8):</strong> For the <strong>7 lower storage bins</strong>:
                 <ul>
                     <li><strong>2x Lower Locker Bins:</strong> <code>11.0" W × 17" D × 10" H</code></li>
-                    <li><strong>2x North Bench Bins:</strong> <code>13.0" W × 17" D × 10" H</code></li>
+                    <li><strong>2x North Bench Bins:</strong> <code>12.5" W × 17" D × 10" H</code></li>
                     <li><strong>3x East Bench Bins:</strong> <code>9.5" W × 17" D × 10" H</code></li>
                 </ul>
                 <em>(Uses ~1.2 sheets; save the remaining ~0.8 sheet for Stage 2's 8 bins.)</em>
             </li>
             <li><strong>6x 8-foot 2x4 Framing Lumber:</strong> For the three recessed toe-kick platforms.</li>
-            <li><strong>Trim &amp; Hardware:</strong> Half of your solid birch edge trim (<code>1/4" × 3/4"</code> strips) + <code>3.5"</code> craftsman baseboard strips, slotted butcher block expansion brackets (or oversized pocket screws + washers), North door hinge-pin doorstop, felt pads for bin bottoms, and optional Milescraft JointMate + dowels.</li>
+            <li><strong>Trim &amp; Hardware:</strong> Half of your solid birch edge trim (<code>1/4" × 3/4"</code> strips) + <code>3.5"</code> craftsman baseboard strips, slotted butcher block expansion brackets (or oversized pocket screws + washers), heavy-duty <strong>floor-mounted dome doorstop</strong> for the North entry door, felt pads for bin bottoms, and optional Milescraft JointMate + dowels.</li>
             <li><strong>Finishes:</strong> Zinsser BIN shellac primer, satin polyurethane + stain for benchtops, charcoal bin paint, and dark forest green cabinet enamel (<code>#152c16</code>). <em>Tip: 1 gallon of green enamel covers both stages cleanly; if buying a quart for Stage 1 only, snap a photo of the paint tint formula sticker for Stage 2.</em></li>
         </ul>
     </div>
@@ -1209,7 +1222,7 @@
         <div class="alert-title">💡 3 Stage-1 Details That Make Stage 2 Drop Straight In</div>
         <ul>
             <li><strong>Wait to buy Stage 2 lumber &amp; hardware:</strong> You only need the Stage 1 shopping list now—hold off on Stage 2 plywood, beadboard, edge trim, and coat hooks until you're ready. <em>(The only exception is paint: 1 gallon of dark forest green enamel covers both stages with zero tint drift; if buying a quart for Stage 1, save a photo of the paint tint formula sticker.)</em></li>
-            <li><strong>Keep the South benchtop dead-level &amp; flush at <code>44.75"</code>:</strong> Double-check level front-to-back and side-to-side, and confirm the <code>5.25"</code> gap to the South doorway opening (<code>1.25"</code> clear of casing) so the upper locker box lands flush later.</li>
+            <li><strong>Keep the South benchtop dead-level &amp; flush at <code>44.75"</code>:</strong> Double-check level front-to-back and side-to-side, and confirm the <code>5.25"</code> gap to the South doorway opening (<code>1.50"</code> clear of the <code>3-5/8"</code> casing) so the upper locker box lands flush later.</li>
             <li><strong>Save the beadboard for Stage 2:</strong> In Stage 2, cut the 1/4" beadboard backing to <code>72.0"</code> tall so it starts right on top of the South benchtop—no need to run backing behind the lower base.</li>
         </ul>
     </div>
@@ -1225,7 +1238,7 @@
         <ul class="checklist">
             <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-1"><span class="step-text"><strong>Clear mudroom floor &amp; locate wall studs:</strong> Remove floor clutter and Ram Board protection (you can leave the existing South-wall coat hooks up for now!). Find and mark every wall stud center along the North, East, and South walls with painter's tape—and snap a quick reference photo for Stage 2.</span></label></li>
             <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-2"><span class="step-text"><strong>Pick up Stage 1 materials &amp; acclimate butcher block (48 hrs):</strong> Grab only the <strong>Stage 1 Shopping List</strong> (~$779). Unwrap both unfinished birch/maple slabs (<code>96" × 25"</code> and <code>48" × 25"</code>) and rest them flat on stickers indoors for at least 48 hours before cutting.</span></label></li>
-            <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-3"><span class="step-text"><strong>Verify real-world room dimensions &amp; floor high-spot:</strong> Confirm East wall span (<code>71"</code>), North clear space (<code>53"</code>), South clear space (<code>50"</code>), and map floor slope with a 4-ft level so shimming the toe-kick frames is fast and exact.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-3"><span class="step-text"><strong>Verify real-world room dimensions &amp; floor high-spot:</strong> Confirm East wall span (<code>71"</code>), North window/door trim (<code>47.25"</code> / <code>49.25"</code>), South door trim (<code>46.25"</code>), and map floor slope with a 4-ft level so shimming the toe-kick frames is fast and exact.</span></label></li>
         </ul>
     </div>
 
@@ -1238,10 +1251,10 @@
             </div>
         </div>
         <ul class="checklist">
-            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-1"><span class="step-text"><strong>Rip 3/4" birch plywood for North &amp; South base carcasses:</strong> Rip sides, dividers, and bottom shelves to <code>18.0"</code> depth for the South Locker base (<code>44.75" W</code>, 2 visible bays) and North Bench base (<code>49.0" W</code>, 2 visible bays). <em>Wait to cut the East Bench width until North &amp; South bases are anchored in the room.</em></span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-1"><span class="step-text"><strong>Rip 3/4" birch plywood for North &amp; South base carcasses:</strong> Rip sides, dividers, and bottom shelves to <code>18.0"</code> depth for the South Locker base (<code>44.75" W</code>, 2 visible bays) and North Bench base (<code>47.25" W</code>, 2 visible bays, flush with window trim). <em>Wait to cut the East Bench width until North &amp; South bases are anchored in the room.</em></span></label></li>
             <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-2"><span class="step-text"><strong>Edge-band &amp; assemble North &amp; South bases:</strong> Glue and brad-nail <code>1/4" × 3/4"</code> solid birch edge trim onto exposed front plywood edges, sand flush, and assemble both lower carcasses square.</span></label></li>
-            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-3"><span class="step-text"><strong>Build the 7 lower storage bins (from 1/2" birch ply):</strong> Cut panels for 2 Lower Locker bins (<code>11"×17"×10"</code>), 2 North bins (<code>13"×17"×10"</code>), and 3 East bins (<code>9.5"×17"×10"</code>). Cut centered <code>3" × 1.25"</code> finger-pull slots (save your router template for Stage 2's 8 bins!), then glue and 1" brad-nail square.</span></label></li>
-            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-4"><span class="step-text"><strong>Rip &amp; rough-cut all three butcher block slabs:</strong> Rip both slabs to <code>18.5"</code> depth. Cut the <code>96"</code> slab into <code>49.0"</code> (North) and <code>44.75"</code> (South); leave the <code>48"</code> East slab slightly long (<code>~35"</code>) for tight scribing next weekend.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-3"><span class="step-text"><strong>Build the 7 lower storage bins (from 1/2" birch ply):</strong> Cut panels for 2 Lower Locker bins (<code>11"×17"×10"</code>), 2 North bins (<code>12.5"×17"×10"</code>), and 3 East bins (<code>9.5"×17"×10"</code>). Cut centered <code>3" × 1.25"</code> finger-pull slots (save your router template for Stage 2's 8 bins!), then glue and 1" brad-nail square.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-4"><span class="step-text"><strong>Rip &amp; rough-cut all three butcher block slabs:</strong> Rip both slabs to <code>18.5"</code> depth. Cut the <code>96"</code> slab into <code>47.25"</code> (North) and <code>44.75"</code> (South); leave the <code>48"</code> East slab slightly long (<code>~35"</code>) for tight scribing next weekend.</span></label></li>
             <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-5"><span class="step-text"><strong>Prime &amp; paint bases, baseboard &amp; 7 lower bins:</strong> Sand to 220-grit, apply 1 coat Zinsser BIN shellac primer, scuff smooth (320-grit), and apply 2 thin coats of dark forest green (<code>#152c16</code>) urethane enamel on bases and <code>3.5"</code> craftsman baseboard strips—plus dark charcoal (or clear coat) on the 7 lower bins.</span></label></li>
             <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-6"><span class="step-text"><strong>Stain &amp; seal all three butcher block tops (4 coats poly):</strong> Sand to 220-grit, apply honey stain if desired, and seal <strong>both top and bottom faces</strong> with 4 coats of satin polyurethane (light 320-grit scuff between coats) to prevent cupping.</span></label></li>
         </ul>
@@ -1257,10 +1270,10 @@
         </div>
         <ul class="checklist">
             <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-1"><span class="step-text"><strong>Build, shim &amp; anchor the three 2x4 toe-kick platforms:</strong> Assemble the recessed (<code>2.5"</code> toe-kick, <code>3.5"</code> tall) frames. Shim from the floor high-spot until all three platforms are 100% level across the entire U-shape, then screw into wall studs and subfloor.</span></label></li>
-            <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-2"><span class="step-text"><strong>Install North &amp; South base carcasses:</strong> Set both finished bases onto the platforms, verify clearances (<code>5.25"</code> to South doorway opening, <code>4"</code> to North entry door), and screw into wall studs.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-2"><span class="step-text"><strong>Install North &amp; South base carcasses:</strong> Set both finished bases onto the platforms, verify clearances (<code>1.50"</code> to South doorway trim, <code>2.0"</code> to North entry door trim &amp; flush with North window casing), and screw into wall studs.</span></label></li>
             <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-3"><span class="step-text"><strong>Measure, cut, paint &amp; install East bench + corner posts:</strong> Measure the exact real-world span between the installed North and South bases (<code>~35"</code>). Cut the East bottom shelf and 2 dividers (3 equal bays), prime/paint forest green, slide in, and install the <code>2" × 2"</code> inside corner pillars.</span></label></li>
             <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-4"><span class="step-text"><strong>Scribe &amp; mount the U-shaped butcher block tops:</strong> Scribe North and South back edges to wall curvature using the 5°–10° back-bevel jigsaw trick, trim the East slab (<code>~34.0"</code>) for crisp 90° butt joints with uniform <code>0.5"</code> front overhangs, verify the South top is dead-level, and fasten from underneath with slotted expansion brackets or oversized pocket holes + washers.</span></label></li>
-            <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-5"><span class="step-text"><strong>Wrap craftsman baseboard, install doorstop &amp; load 7 lower bins:</strong> Miter and brad-nail the painted <code>3.5"</code> green craftsman baseboard around all toe kicks, install the North hinge-pin doorstop, stick <strong>felt pads</strong> under all 7 lower bins, and slide them in—your bench is ready to use!</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-5"><span class="step-text"><strong>Wrap craftsman baseboard, mount floor doorstop &amp; load 7 lower bins:</strong> Miter and brad-nail the painted <code>3.5"</code> green craftsman baseboard around all toe kicks, anchor the <strong>floor-mounted dome doorstop</strong> ~<code>28"–32"</code> from the North door hinge (stops cleanly at ~<code>95°–100°</code> with zero hinge stress), stick <strong>felt pads</strong> under all 7 lower bins, and slide them in—your bench is ready to use!</span></label></li>
         </ul>
     </div>
 
@@ -1284,10 +1297,10 @@
         <ul class="checklist">
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-0"><span class="step-text"><strong>Pick up Stage 2 materials (~$221):</strong> Grab the <strong>Stage 2 Shopping List</strong> (1 sheet 3/4" ply, 1 sheet 1/2" ply, 1 sheet 1/4" beadboard, remaining birch edge trim, 8 bronze double hooks, and 3"–3-1/2" GRK cabinet screws) and pull out your saved Stage 1 offcuts and paint.</span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-1"><span class="step-text"><strong>Rip 3/4" birch plywood for the 4-bay upper lockers:</strong> Rip 5 vertical uprights (<code>72.0" H × 17.75" D</code>), roof panel, and upper cubby divider shelf (<code>44.75" W</code> overall, <code>10.25"</code> interior bay widths).</span></label></li>
-            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-2"><span class="step-text"><strong>Cut 72" beadboard backing &amp; stud hanging cleats:</strong> Cut the <code>1/4"</code> beadboard panel to <code>44.75" W × 72.0" H</code> (starts cleanly right on top of the South benchtop) plus the <code>3"</code>-wide top cleat and <code>2"</code>-wide bottom cleat from 3/4" plywood.</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-2"><span class="step-text"><strong>Cut 72" beadboard backing, Bay 1 electrical cutout &amp; cleats:</strong> Cut the <code>1/4"</code> beadboard panel to <code>44.75" W × 72.0" H</code> (starts cleanly right on top of the South benchtop). Measure and jigsaw a neat rectangular access cutout in <strong>Bay 1</strong> (<code>~39.5"–42.5"</code> from East corner) so the South wall blank electrical box stays code-accessible. Cut the <code>3"</code> top cleat and <code>2"</code> bottom cleat from 3/4" plywood.</span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-3"><span class="step-text"><strong>Route 8 soft arched valances:</strong> Make one clean MDF/plywood master arch template (<code>10.25" W</code>) and flush-trim route 4 upper cubby valances (<code>3.5" H</code>, <code>2.25"</code> drop) and 4 main bay valances (<code>4.0" H</code>, <code>2.5"</code> drop) for crisp, identical arches.</span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-4"><span class="step-text"><strong>Edge-band exposed locker fronts:</strong> Glue and brad-nail <code>1/4" × 3/4"</code> solid birch trim onto the front edges of all 5 uprights, cubby shelves, roof, and valances. Sand completely flush.</span></label></li>
-            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-5"><span class="step-text"><strong>Pre-finish all locker panels flat before assembly:</strong> Sand to 220-grit, apply 1 coat Zinsser BIN primer, scuff smooth, and roll/spray 2 thin coats of your saved Stage 1 dark forest green enamel onto the dividers, shelves, valances, cleats, and beadboard while everything is still flat.</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-5"><span class="step-text"><strong>Pre-finish all locker panels flat before assembly:</strong> Sand to 220-grit, apply 1 coat Zinsser BIN primer, scuff smooth, and roll/spray 2 thin coats of your saved Stage 1 dark forest green enamel onto the dividers, shelves, valances, cleats, beadboard, and the Bay 1 electrical cover plate while everything is flat.</span></label></li>
         </ul>
     </div>
 
@@ -1302,7 +1315,7 @@
         <ul class="checklist">
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-1"><span class="step-text"><strong>Remove temporary South-wall coat hooks &amp; patch holes:</strong> Take down the old hooks (the beadboard backing will cover the wall behind the lockers, so just knock down any protruding drywall anchors).</span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-2"><span class="step-text"><strong>Assemble the 4-bay upper locker unit:</strong> Join the pre-painted uprights, cubby shelf, roof, 8 arched valances, beadboard backing, and top/bottom hanging cleats in the shop.</span></label></li>
-            <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-3"><span class="step-text"><strong>Set on South benchtop &amp; anchor into wall studs:</strong> Lift the assembled upper unit onto the finished South butcher block (confirm flush edge and <code>1.25"</code> clearance to doorway trim). Drive <code>3"</code>–<code>3-1/2"</code> washer-head cabinet screws through both cleats directly into the marked wall studs. <em>Do not glue or dowel into the butcher block.</em></span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-3"><span class="step-text"><strong>Set on South benchtop &amp; anchor into wall studs:</strong> Lift the assembled upper unit onto the finished South butcher block (confirm flush edge, <code>1.50"</code> clearance to doorway trim, and clean alignment over the Bay 1 electrical box). Drive <code>3"</code>–<code>3-1/2"</code> washer-head cabinet screws through both cleats directly into the marked wall studs, and reinstall the painted electrical cover plate. <em>Do not glue or dowel into the butcher block.</em></span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-4"><span class="step-text"><strong>Mount 8 staggered warm bronze double hooks:</strong> Inside each <code>10.25"</code> bay, mount the left hook forward and higher (<code>57.5"</code> off floor / <code>39.5"</code> above benchtop) and the right hook deeper and lower (<code>54.5"</code> off floor / <code>36.5"</code> above benchtop) so coats hang cleanly without tangling.</span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-5"><span class="step-text"><strong>Build &amp; finish the 8 remaining bins (from 1/2" birch ply):</strong> Batch-cut 4 Top cubby bins (<code>9.25"×17"×10"</code>) and 4 Seat bins (<code>9.25"×17"×8"</code>), route the centered <code>3" × 1.25"</code> finger-pull handles using your Stage 1 template, glue/brad-nail square, prime, and paint dark charcoal.</span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-6"><span class="step-text"><strong>Apply felt pads &amp; slide in all 8 locker bins:</strong> Stick thin felt pads under every bin corner, touch up any install nicks on the green cabinetry, and load up all 4 kids' bays!</span></label></li>
@@ -1326,10 +1339,11 @@
     </div>
 
     <div class="alert alert-important">
-        <div class="alert-title">🚪 Door Clearances</div>
+        <div class="alert-title">🚪 Door Clearances &amp; South Wall Electrical Box</div>
         <ul>
-            <li><strong>South Door (Exterior Back Door):</strong> The locker base ends 5.25" from the rough door opening. With a 4" door trim casing, the side of the locker sits 1.25" clear of the casing with no electrical obstruction on the South wall.</li>
-            <li><strong>North Door Inward Swing:</strong> Because the North door swings inward toward the East, install a sturdy hinge-pin doorstop to protect the door lever from impacting the North bench carcass.</li>
+            <li><strong>South Doorway (<code>46.25"</code> trim edge):</strong> The <code>44.75"</code> locker unit leaves a clean <code>1.50"</code> drywall reveal clear of the <code>3-5/8"</code> white door casing.</li>
+            <li><strong>South Wall Blank Electrical Plate (<code>~39.5"–42.5"</code> from East):</strong> Lands squarely inside <strong>Bay 1</strong> (<code>33.75"–44.0"</code>), completely missing every vertical divider. Jigsaw a rectangular access cutout in the <code>1/4"</code> beadboard backing so the junction box stays NEC code-accessible, and paint the blank cover plate dark forest green to blend right in.</li>
+            <li><strong>North Entry Door (<code>49.25"</code> trim edge / <code>53.0"</code> hinge):</strong> Ending the North bench at <code>47.25"</code> aligns flush with the North window trim, leaves a <code>2.0"</code> reveal to the door casing, and gives ~<code>107°</code> max swing before the lower door panel would touch the <code>18"</code> butcher block corner. Skip hinge-pin stops (too much leverage on a heavy exterior door) and install a <strong>heavy-duty floor-mounted dome stop</strong> ~<code>28"–32"</code> out from the hinge to stop the door solidly at ~<code>95°–100°</code>.</li>
         </ul>
     </div>
 
@@ -1411,7 +1425,7 @@
             </tr>
             <tr>
                 <td><strong>Fasteners &amp; Stop</strong></td>
-                <td>Pocket screws, expansion brackets, felt pads &amp; hinge-pin doorstop</td>
+                <td>Pocket screws, expansion brackets, felt pads &amp; floor-mounted dome doorstop</td>
                 <td>-</td>
                 <td>-</td>
                 <td>$20.00</td>
