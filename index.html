@@ -463,6 +463,77 @@
             transition: width 0.25s ease;
         }
 
+        .progress-stages {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 12px;
+        }
+
+        .stage-pill {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background: #f3f6f3;
+            border: 1px solid #d6e2d7;
+            padding: 4px 11px;
+            border-radius: 999px;
+        }
+
+        .stage-banner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: linear-gradient(135deg, #152c16 0%, #234625 100%);
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 18px 24px;
+            margin: 34px 0 18px 0;
+            box-shadow: var(--shadow);
+        }
+
+        .stage-banner-secondary {
+            background: linear-gradient(135deg, #273c2a 0%, #37553b 100%);
+        }
+
+        .stage-banner-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin: 0 0 3px 0;
+            color: #ffffff;
+        }
+
+        .stage-banner-sub {
+            font-size: 0.88rem;
+            color: #d5e4d6;
+            margin: 0;
+        }
+
+        .stage-banner-tag {
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: #ffffff;
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 5px 12px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        tr.stage-divider-row td {
+            background-color: #eef4ef;
+            color: var(--primary-color);
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            font-size: 0.92rem;
+            padding: 10px 18px;
+            border-top: 1px solid #cfe0d2;
+            border-bottom: 1px solid #cfe0d2;
+        }
+
         /* Interactive Checklist */
         .checklist {
             list-style: none;
@@ -1033,8 +1104,8 @@
         <li><strong>Milescraft JointMate &amp; Dowels:</strong> Optional alignment pins for carcass face assembly.</li>
     </ul>
 
-    <h2>4. Build Timeline &amp; Step-by-Step Checklist</h2>
-    <p>Plan for roughly <strong>35–50 active hands-on hours</strong> spread across <strong>4 weekends</strong> (plus upfront acclimation and finish cure times). Check off tasks as you go—progress saves automatically in your browser.</p>
+    <h2>4. Two-Stage Build Timeline &amp; Step-by-Step Checklist</h2>
+    <p>This build splits cleanly into <strong>two independent stages</strong> right at the <code>18"</code> butcher block seam (~<strong>35–50 active hours</strong> total across 4 weekends). Complete <strong>Stage 1</strong> to get a fully functional mudroom bench and shoe storage immediately while keeping your existing South-wall coat hooks up—then drop <strong>Stage 2</strong> straight onto the finished South benchtop whenever you're ready, with zero rework. Progress saves automatically in your browser.</p>
 
     <table>
         <thead>
@@ -1046,48 +1117,54 @@
             </tr>
         </thead>
         <tbody>
+            <tr class="stage-divider-row">
+                <td colspan="4">Stage 1: U-Shaped Bench &amp; 7 Lower Bins (~2 Weekends &bull; 18–25 hrs) — Mudroom fully usable after this stage</td>
+            </tr>
             <tr>
-                <td><strong>Pre-Build</strong><br><small>2+ days prior</small></td>
-                <td>Materials pickup, butcher block acclimation, clear room &amp; mark studs</td>
+                <td><strong>Stage 1 Prep</strong><br><small>2+ days prior</small></td>
+                <td>Pick up Stage 1 materials (+ full paint gallon), acclimate butcher block, clear floor &amp; mark studs</td>
                 <td>1–2 hrs</td>
                 <td>48 hrs indoor acclimation</td>
             </tr>
             <tr>
                 <td><strong>Weekend 1</strong></td>
-                <td>Rip 3/4" ply, edge-band, cut 8 arched valances, build North/South bases, rough-cut tops</td>
-                <td>10–14 hrs</td>
-                <td>Glue dry overnight</td>
-            </tr>
-            <tr>
-                <td><strong>Weekend 2</strong></td>
-                <td>220-grit prep, BIN primer + 2 coats dark forest green (flat pre-finish), 4 coats poly on tops</td>
-                <td>8–10 hrs</td>
+                <td>Rip &amp; build North/South bases + 7 lower bins, rough-cut tops, prime/paint green &amp; 4 coats poly</td>
+                <td>9–12 hrs</td>
                 <td>2–3 days dry between coats</td>
             </tr>
             <tr>
+                <td><strong>Weekend 2</strong></td>
+                <td>Level 2x4 platforms, fit East bench in place, scribe/mount U-shaped tops, baseboard, doorstop &amp; 7 bins</td>
+                <td>8–11 hrs</td>
+                <td>7–14 day enamel cure (use felt pads)</td>
+            </tr>
+            <tr class="stage-divider-row">
+                <td colspan="4">Stage 2: 4-Bay Upper Lockers, Hooks &amp; 8 Remaining Bins (~2 Weekends &bull; 17–25 hrs) — Drops onto South benchtop</td>
+            </tr>
+            <tr>
                 <td><strong>Weekend 3</strong></td>
-                <td>Level 2x4 platforms, fit East bench in place, scribe &amp; mount tops, stud-mount uppers, baseboard</td>
-                <td>8–10 hrs</td>
-                <td>Touch-up dry</td>
+                <td>Rip locker panels, cut 72" beadboard &amp; cleats, route 8 arched valances, edge-band &amp; paint flat</td>
+                <td>9–12 hrs</td>
+                <td>1–2 days paint dry</td>
             </tr>
             <tr>
                 <td><strong>Weekend 4</strong></td>
-                <td>Build &amp; finish 15 birch storage bins, mount 8 staggered bronze hooks, doorstop &amp; felt pads</td>
-                <td>8–12 hrs</td>
-                <td>7–14 day full enamel cure</td>
+                <td>Remove old hooks, assemble &amp; stud-mount 4-bay lockers, hang 8 bronze hooks, build/finish 8 upper &amp; seat bins</td>
+                <td>8–13 hrs</td>
+                <td>7–14 day enamel cure</td>
             </tr>
             <tr class="total-row">
                 <td><strong>TOTAL</strong></td>
                 <td><strong>Complete Mudroom Built-in &amp; 15 Custom Bins</strong></td>
                 <td><strong>35–50 hrs</strong></td>
-                <td><strong>~4 weekends</strong></td>
+                <td><strong>Two 2-weekend stages</strong></td>
             </tr>
         </tbody>
     </table>
 
     <div class="progress-bar-card">
         <div class="progress-top">
-            <span class="progress-label">Build Progress</span>
+            <span class="progress-label">Overall Build Progress</span>
             <div class="progress-meta">
                 <span id="progress-count">0 / 25 steps completed (0%)</span>
                 <button type="button" class="reset-btn" id="reset-checklist">Reset</button>
@@ -1096,88 +1173,121 @@
         <div class="progress-track">
             <div class="progress-fill" id="progress-fill"></div>
         </div>
+        <div class="progress-stages">
+            <span class="stage-pill" id="stage1-count">Stage 1 (Bench): 0 / 14</span>
+            <span class="stage-pill" id="stage2-count">Stage 2 (Lockers): 0 / 11</span>
+        </div>
+    </div>
+
+    <!-- STAGE 1 -->
+    <div class="stage-banner">
+        <div>
+            <div class="stage-banner-title">Stage 1 — U-Shaped Bench &amp; 7 Lower Bins</div>
+            <p class="stage-banner-sub">Clears the floor, installs all three honey butcher block benches, and keeps your existing wall coat hooks usable until Stage 2.</p>
+        </div>
+        <span class="stage-banner-tag">18–25 hrs &bull; 2 Weekends</span>
+    </div>
+
+    <div class="alert alert-tip">
+        <div class="alert-title">💡 3 Stage-1 Details That Make Stage 2 Drop Straight In</div>
+        <ul>
+            <li><strong>Buy all forest green paint up front:</strong> One gallon covers both stages—seal the leftover paint tightly so Stage 2 matches with zero tint drift.</li>
+            <li><strong>Keep the South benchtop dead-level &amp; flush at <code>44.75"</code>:</strong> Double-check level front-to-back and side-to-side, and confirm the <code>5.25"</code> gap to the South doorway opening (<code>1.25"</code> clear of casing) so the upper locker box lands flush later.</li>
+            <li><strong>Save the beadboard for Stage 2:</strong> Cut the 1/4" beadboard backing to <code>72.0"</code> tall so it starts right on top of the South benchtop—no need to run backing behind the lower base.</li>
+        </ul>
     </div>
 
     <div class="step-section">
         <div class="step-header">
-            <div class="step-title">Pre-Build: Materials, Acclimation &amp; Room Prep</div>
+            <div class="step-title">Stage 1 Prep: Materials, Acclimation &amp; Room Prep</div>
             <div class="step-badges">
                 <span class="badge badge-time">1–2 hrs active</span>
                 <span class="badge badge-wait">48 hr acclimation</span>
             </div>
         </div>
         <ul class="checklist">
-            <li><label><input type="checkbox" data-step="prep-1"><span class="step-text"><strong>Clear mudroom &amp; locate wall studs:</strong> Remove clutter, existing hooks, and Ram Board floor protection. Find and mark every wall stud center along the North, East, and South walls with painter's tape.</span></label></li>
-            <li><label><input type="checkbox" data-step="prep-2"><span class="step-text"><strong>Pick up materials &amp; acclimate butcher block (48 hrs):</strong> Unwrap both unfinished birch/maple slabs (<code>96" × 25"</code> and <code>48" × 25"</code>) and let them rest flat on stickers inside the house for at least 48 hours so they don't warp or check after cutting.</span></label></li>
-            <li><label><input type="checkbox" data-step="prep-3"><span class="step-text"><strong>Verify real-world room dimensions &amp; floor level:</strong> Double-check East wall span (<code>71"</code>), North clear space (<code>53"</code>), South clear space (<code>50"</code>), and find the floor high-spot with a 4-ft level so shimming is predictable.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-1"><span class="step-text"><strong>Clear mudroom floor &amp; locate wall studs:</strong> Remove floor clutter and Ram Board protection (you can leave the existing South-wall coat hooks up for now!). Find and mark every wall stud center along the North, East, and South walls with painter's tape—and snap a quick reference photo for Stage 2.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-2"><span class="step-text"><strong>Pick up Stage 1 materials &amp; acclimate butcher block (48 hrs):</strong> Unwrap both unfinished birch/maple slabs (<code>96" × 25"</code> and <code>48" × 25"</code>) and rest them flat on stickers indoors for at least 48 hours. Buy your full gallon of dark forest green cabinet paint now so Stage 1 &amp; 2 share the same batch.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-3"><span class="step-text"><strong>Verify real-world room dimensions &amp; floor high-spot:</strong> Confirm East wall span (<code>71"</code>), North clear space (<code>53"</code>), South clear space (<code>50"</code>), and map floor slope with a 4-ft level so shimming the toe-kick frames is fast and exact.</span></label></li>
         </ul>
     </div>
 
     <div class="step-section">
         <div class="step-header">
-            <div class="step-title">Weekend 1: Shop Cuts, Edge Banding, Arches &amp; Base Carcasses</div>
+            <div class="step-title">Stage 1 · Weekend 1: Base Carcasses, 7 Lower Bins &amp; Finishing</div>
             <div class="step-badges">
-                <span class="badge badge-time">10–14 hrs active</span>
+                <span class="badge badge-time">9–12 hrs active</span>
+                <span class="badge badge-wait">2–3 days dry/poly</span>
             </div>
         </div>
         <ul class="checklist">
-            <li><label><input type="checkbox" data-step="w1-1"><span class="step-text"><strong>Rip 3/4" birch plywood carcasses:</strong> Rip carcass sides, uprights, dividers, and bottom shelves to <code>18.0"</code> depth (<code>17.75"</code> where the 1/4" backing sits). Label every piece clearly. <em>Do not cut the East Bench width yet—wait until North &amp; South bases are installed.</em></span></label></li>
-            <li><label><input type="checkbox" data-step="w1-2"><span class="step-text"><strong>Cut 1/4" beadboard backing &amp; hanging cleats:</strong> Cut the beadboard panel for the South lockers (<code>44.75" W × 86.5" H</code>) plus the <code>3"</code>-wide top hanging cleat and <code>2"</code>-wide bottom hanging cleat from 3/4" plywood.</span></label></li>
-            <li><label><input type="checkbox" data-step="w1-3"><span class="step-text"><strong>Cut 8 soft arched valances (use a router template):</strong> Make one clean MDF/plywood master arch template (<code>10.25" W</code>) and flush-trim route 4 upper cubby valances (<code>3.5" H</code>, <code>2.25"</code> arch drop) and 4 main bay valances (<code>4.0" H</code>, <code>2.5"</code> arch drop) for identical curves.</span></label></li>
-            <li><label><input type="checkbox" data-step="w1-4"><span class="step-text"><strong>Edge-band exposed plywood fronts:</strong> Glue and brad-nail <code>1/4" × 3/4"</code> solid birch trim strips onto all exposed front edges of dividers, shelves, and valances. Sand completely flush once dry.</span></label></li>
-            <li><label><input type="checkbox" data-step="w1-5"><span class="step-text"><strong>Assemble North &amp; South base carcasses only:</strong> Build the South Locker base (<code>44.75" W</code>, 2 visible bays) and North Bench base (<code>49.0" W</code>, 2 visible bays). Keep the upper 4-bay locker parts <strong>unassembled</strong> so you can paint them flat next weekend.</span></label></li>
-            <li><label><input type="checkbox" data-step="w1-6"><span class="step-text"><strong>Rip &amp; rough-cut butcher block slabs:</strong> Rip both slabs to <code>18.5"</code> depth. Cut the <code>96"</code> slab into <code>49.0"</code> (North) and <code>44.75"</code> (South). Leave the <code>48"</code> East slab slightly long (<code>~35"</code>) for precision fitting in Weekend 3.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-1"><span class="step-text"><strong>Rip 3/4" birch plywood for North &amp; South base carcasses:</strong> Rip sides, dividers, and bottom shelves to <code>18.0"</code> depth for the South Locker base (<code>44.75" W</code>, 2 visible bays) and North Bench base (<code>49.0" W</code>, 2 visible bays). <em>Wait to cut the East Bench width until North &amp; South bases are anchored in the room.</em></span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-2"><span class="step-text"><strong>Edge-band &amp; assemble North &amp; South bases:</strong> Glue and brad-nail <code>1/4" × 3/4"</code> solid birch edge trim onto exposed front plywood edges, sand flush, and assemble both lower carcasses square.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-3"><span class="step-text"><strong>Build the 7 lower storage bins (from 1/2" birch ply):</strong> Cut panels for 2 Lower Locker bins (<code>11"×17"×10"</code>), 2 North bins (<code>13"×17"×10"</code>), and 3 East bins (<code>9.5"×17"×10"</code>). Cut centered <code>3" × 1.25"</code> finger-pull slots (save your router template for Stage 2's 8 bins!), then glue and 1" brad-nail square.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-4"><span class="step-text"><strong>Rip &amp; rough-cut all three butcher block slabs:</strong> Rip both slabs to <code>18.5"</code> depth. Cut the <code>96"</code> slab into <code>49.0"</code> (North) and <code>44.75"</code> (South); leave the <code>48"</code> East slab slightly long (<code>~35"</code>) for tight scribing next weekend.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-5"><span class="step-text"><strong>Prime &amp; paint bases, baseboard &amp; 7 lower bins:</strong> Sand to 220-grit, apply 1 coat Zinsser BIN shellac primer, scuff smooth (320-grit), and apply 2 thin coats of dark forest green (<code>#152c16</code>) urethane enamel on bases and <code>3.5"</code> craftsman baseboard strips—plus dark charcoal (or clear coat) on the 7 lower bins.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w1-6"><span class="step-text"><strong>Stain &amp; seal all three butcher block tops (4 coats poly):</strong> Sand to 220-grit, apply honey stain if desired, and seal <strong>both top and bottom faces</strong> with 4 coats of satin polyurethane (light 320-grit scuff between coats) to prevent cupping.</span></label></li>
         </ul>
     </div>
 
     <div class="step-section">
         <div class="step-header">
-            <div class="step-title">Weekend 2: Sanding, Pre-Finishing &amp; Polyurethane</div>
+            <div class="step-title">Stage 1 · Weekend 2: Bench Installation &amp; Move-In</div>
             <div class="step-badges">
-                <span class="badge badge-time">8–10 hrs active</span>
-                <span class="badge badge-wait">2–3 days dry time</span>
-            </div>
-        </div>
-        <ul class="checklist">
-            <li><label><input type="checkbox" data-step="w2-1"><span class="step-text"><strong>Prep sand &amp; shellac prime:</strong> Sand base carcasses, unassembled upper locker dividers/shelves, 8 valances, beadboard backing, and <code>3.5"</code> craftsman baseboard strips to 220-grit. Apply 1 coat of Zinsser BIN shellac primer and scuff smooth (320-grit).</span></label></li>
-            <li><label><input type="checkbox" data-step="w2-2"><span class="step-text"><strong>Paint dark forest green (2 thin coats):</strong> Roll (high-density foam/flocked roller) or spray 2 coats of dark forest green (<code>#152c16</code>) urethane acrylic cabinet enamel while the upper dividers and beadboard are still flat—much cleaner and faster than painting inside <code>10.25"</code> bays.</span></label></li>
-            <li><label><input type="checkbox" data-step="w2-3"><span class="step-text"><strong>Stain &amp; seal butcher block (4 coats poly):</strong> Sand benchtops to 220-grit, apply honey stain (if desired), and finish with 4 coats of satin polyurethane on <strong>both top and bottom faces</strong> to prevent seasonal cupping, lightly sanding (320-grit) between coats.</span></label></li>
-        </ul>
-    </div>
-
-    <div class="step-section">
-        <div class="step-header">
-            <div class="step-title">Weekend 3: Mudroom Install, Scribing &amp; Upper Lockers</div>
-            <div class="step-badges">
-                <span class="badge badge-time">8–10 hrs active</span>
-            </div>
-        </div>
-        <ul class="checklist">
-            <li><label><input type="checkbox" data-step="w3-1"><span class="step-text"><strong>Build, level &amp; anchor 2x4 toe-kick platforms:</strong> Assemble the three <code>3.5"</code>-tall recessed (<code>2.5"</code> toe-kick) 2x4 frames. Shim from the high spot until all three platforms are 100% level across the room, then screw into wall studs and subfloor.</span></label></li>
-            <li><label><input type="checkbox" data-step="w3-2"><span class="step-text"><strong>Install North &amp; South base carcasses:</strong> Place the finished Locker base and North Bench base onto the platforms, confirm plumb and door clearances (<code>5.25"</code> to South opening, <code>4"</code> to North trim), and screw into wall studs.</span></label></li>
-            <li><label><input type="checkbox" data-step="w3-3"><span class="step-text"><strong>Measure, cut &amp; install East bench + corner posts:</strong> Measure the exact real-world gap between the installed North and South bases (<code>~35"</code>). Cut the East shelf and 2 dividers (3 equal bays) in the shop, prime/paint, slide into place, and install the <code>2" × 2"</code> inside corner support pillars.</span></label></li>
-            <li><label><input type="checkbox" data-step="w3-4"><span class="step-text"><strong>Scribe &amp; cut butcher block tops:</strong> Set the North and South slabs in place and scribe back edges to wall curvature using the 5°–10° back-bevel jigsaw trick. Measure and trim the East slab (<code>~34.0"</code>) for tight 90° butt joints with uniform <code>0.5"</code> front overhangs.</span></label></li>
-            <li><label><input type="checkbox" data-step="w3-5"><span class="step-text"><strong>Fasten benchtops with movement relief:</strong> Secure all three slabs from underneath using slotted expansion angle brackets or oversized pocket screw holes with washers—never rigid glue across grain—so seasonal wood movement won't crack the tops.</span></label></li>
-            <li><label><input type="checkbox" data-step="w3-6"><span class="step-text"><strong>Assemble &amp; stud-mount 4-bay upper lockers:</strong> Assemble the pre-painted upper dividers, cubby shelf, roof, 8 arched valances, beadboard backing, and top/bottom cleats. Set onto the South benchtop (<code>1.25"</code> clear of doorway casing) and drive <code>3"</code>–<code>3-1/2"</code> washer-head cabinet screws through both cleats into wall studs. Do not glue uprights to the butcher block.</span></label></li>
-            <li><label><input type="checkbox" data-step="w3-7"><span class="step-text"><strong>Install craftsman baseboard wrap &amp; touch up:</strong> Miter and brad-nail the painted <code>3.5"</code> dark forest green craftsman baseboard around all recessed toe kicks, putty nail holes, and touch up any installation scuffs.</span></label></li>
-        </ul>
-    </div>
-
-    <div class="step-section">
-        <div class="step-header">
-            <div class="step-title">Weekend 4: 15 Custom Storage Bins, Hooks &amp; Final Details</div>
-            <div class="step-badges">
-                <span class="badge badge-time">8–12 hrs active</span>
+                <span class="badge badge-time">8–11 hrs active</span>
                 <span class="badge badge-wait">7–14 day enamel cure</span>
             </div>
         </div>
         <ul class="checklist">
-            <li><label><input type="checkbox" data-step="w4-1"><span class="step-text"><strong>Batch-cut all 15 bins from 1/2" birch plywood:</strong> Cut panels for 4 Top bins (<code>9.25"×17"×10"</code>), 4 Seat bins (<code>9.25"×17"×8"</code>), 2 Lower Locker bins (<code>11"×17"×10"</code>), 2 North bins (<code>13"×17"×10"</code>), and 3 East bins (<code>9.5"×17"×10"</code>).</span></label></li>
-            <li><label><input type="checkbox" data-step="w4-2"><span class="step-text"><strong>Cut finger-pull slots &amp; assemble boxes:</strong> Cut centered <code>3" × 1.25"</code> front finger-pull handles (router template + flush-trim bit saves hours over jigsawing), then glue and 1" brad-nail all 15 boxes square.</span></label></li>
-            <li><label><input type="checkbox" data-step="w4-3"><span class="step-text"><strong>Finish bins &amp; apply felt pads:</strong> Sand to 220-grit, prime, and paint dark charcoal (or clear-coat for natural birch contrast). Stick thin <strong>felt pads</strong> on all four bottom corners of every bin to prevent paint blocking and ensure smooth sliding.</span></label></li>
-            <li><label><input type="checkbox" data-step="w4-4"><span class="step-text"><strong>Mount 8 staggered bronze coat hooks:</strong> Inside each <code>10.25"</code> locker bay, mount the left double hook forward and higher (<code>57.5"</code> off floor) and the right double hook deeper and lower (<code>54.5"</code> off floor) so coats and backpacks hang cleanly without clashing.</span></label></li>
-            <li><label><input type="checkbox" data-step="w4-5"><span class="step-text"><strong>Install North door hinge-pin doorstop:</strong> Mount a sturdy hinge-pin doorstop on the inward-swinging North entry door so the lever handle cannot hit the North bench carcass.</span></label></li>
-            <li><label><input type="checkbox" data-step="w4-6"><span class="step-text"><strong>Load bins &amp; move in:</strong> Slide all 15 felt-padded bins into place once paint has cured (allow 7–14 days from final coat before loading heavy winter gear without pads).</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-1"><span class="step-text"><strong>Build, shim &amp; anchor the three 2x4 toe-kick platforms:</strong> Assemble the recessed (<code>2.5"</code> toe-kick, <code>3.5"</code> tall) frames. Shim from the floor high-spot until all three platforms are 100% level across the entire U-shape, then screw into wall studs and subfloor.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-2"><span class="step-text"><strong>Install North &amp; South base carcasses:</strong> Set both finished bases onto the platforms, verify clearances (<code>5.25"</code> to South doorway opening, <code>4"</code> to North entry door), and screw into wall studs.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-3"><span class="step-text"><strong>Measure, cut, paint &amp; install East bench + corner posts:</strong> Measure the exact real-world span between the installed North and South bases (<code>~35"</code>). Cut the East bottom shelf and 2 dividers (3 equal bays), prime/paint forest green, slide in, and install the <code>2" × 2"</code> inside corner pillars.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-4"><span class="step-text"><strong>Scribe &amp; mount the U-shaped butcher block tops:</strong> Scribe North and South back edges to wall curvature using the 5°–10° back-bevel jigsaw trick, trim the East slab (<code>~34.0"</code>) for crisp 90° butt joints with uniform <code>0.5"</code> front overhangs, verify the South top is dead-level, and fasten from underneath with slotted expansion brackets or oversized pocket holes + washers.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-w2-5"><span class="step-text"><strong>Wrap craftsman baseboard, install doorstop &amp; load 7 lower bins:</strong> Miter and brad-nail the painted <code>3.5"</code> green craftsman baseboard around all toe kicks, install the North hinge-pin doorstop, stick <strong>felt pads</strong> under all 7 lower bins, and slide them in—your bench is ready to use!</span></label></li>
+        </ul>
+    </div>
+
+    <!-- STAGE 2 -->
+    <div class="stage-banner stage-banner-secondary">
+        <div>
+            <div class="stage-banner-title">Stage 2 — 4-Bay Upper Lockers, Hooks &amp; 8 Remaining Bins</div>
+            <p class="stage-banner-sub">Build at your own pace in the shop, then set straight onto the finished South benchtop and anchor to wall studs.</p>
+        </div>
+        <span class="stage-banner-tag">17–25 hrs &bull; 2 Weekends</span>
+    </div>
+
+    <div class="step-section">
+        <div class="step-header">
+            <div class="step-title">Stage 2 · Weekend 3: Locker Cuts, Arched Valances &amp; Flat Pre-Finishing</div>
+            <div class="step-badges">
+                <span class="badge badge-time">9–12 hrs active</span>
+                <span class="badge badge-wait">1–2 days paint dry</span>
+            </div>
+        </div>
+        <ul class="checklist">
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-1"><span class="step-text"><strong>Rip 3/4" birch plywood for the 4-bay upper lockers:</strong> Rip 5 vertical uprights (<code>72.0" H × 17.75" D</code>), roof panel, and upper cubby divider shelf (<code>44.75" W</code> overall, <code>10.25"</code> interior bay widths).</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-2"><span class="step-text"><strong>Cut 72" beadboard backing &amp; stud hanging cleats:</strong> Cut the <code>1/4"</code> beadboard panel to <code>44.75" W × 72.0" H</code> (starts cleanly right on top of the South benchtop) plus the <code>3"</code>-wide top cleat and <code>2"</code>-wide bottom cleat from 3/4" plywood.</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-3"><span class="step-text"><strong>Route 8 soft arched valances:</strong> Make one clean MDF/plywood master arch template (<code>10.25" W</code>) and flush-trim route 4 upper cubby valances (<code>3.5" H</code>, <code>2.25"</code> drop) and 4 main bay valances (<code>4.0" H</code>, <code>2.5"</code> drop) for crisp, identical arches.</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-4"><span class="step-text"><strong>Edge-band exposed locker fronts:</strong> Glue and brad-nail <code>1/4" × 3/4"</code> solid birch trim onto the front edges of all 5 uprights, cubby shelves, roof, and valances. Sand completely flush.</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-5"><span class="step-text"><strong>Pre-finish all locker panels flat before assembly:</strong> Sand to 220-grit, apply 1 coat Zinsser BIN primer, scuff smooth, and roll/spray 2 thin coats of your saved Stage 1 dark forest green enamel onto the dividers, shelves, valances, cleats, and beadboard while everything is still flat.</span></label></li>
+        </ul>
+    </div>
+
+    <div class="step-section">
+        <div class="step-header">
+            <div class="step-title">Stage 2 · Weekend 4: Locker Install, Bronze Hooks &amp; 8 Upper/Seat Bins</div>
+            <div class="step-badges">
+                <span class="badge badge-time">8–13 hrs active</span>
+                <span class="badge badge-wait">7–14 day enamel cure</span>
+            </div>
+        </div>
+        <ul class="checklist">
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-1"><span class="step-text"><strong>Remove temporary South-wall coat hooks &amp; patch holes:</strong> Take down the old hooks (the beadboard backing will cover the wall behind the lockers, so just knock down any protruding drywall anchors).</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-2"><span class="step-text"><strong>Assemble the 4-bay upper locker unit:</strong> Join the pre-painted uprights, cubby shelf, roof, 8 arched valances, beadboard backing, and top/bottom hanging cleats in the shop.</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-3"><span class="step-text"><strong>Set on South benchtop &amp; anchor into wall studs:</strong> Lift the assembled upper unit onto the finished South butcher block (confirm flush edge and <code>1.25"</code> clearance to doorway trim). Drive <code>3"</code>–<code>3-1/2"</code> washer-head cabinet screws through both cleats directly into the marked wall studs. <em>Do not glue or dowel into the butcher block.</em></span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-4"><span class="step-text"><strong>Mount 8 staggered warm bronze double hooks:</strong> Inside each <code>10.25"</code> bay, mount the left hook forward and higher (<code>57.5"</code> off floor / <code>39.5"</code> above benchtop) and the right hook deeper and lower (<code>54.5"</code> off floor / <code>36.5"</code> above benchtop) so coats hang cleanly without tangling.</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-5"><span class="step-text"><strong>Build &amp; finish the 8 remaining bins (from 1/2" birch ply):</strong> Batch-cut 4 Top cubby bins (<code>9.25"×17"×10"</code>) and 4 Seat bins (<code>9.25"×17"×8"</code>), route the centered <code>3" × 1.25"</code> finger-pull handles using your Stage 1 template, glue/brad-nail square, prime, and paint dark charcoal.</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w4-6"><span class="step-text"><strong>Apply felt pads &amp; slide in all 8 locker bins:</strong> Stick thin felt pads under every bin corner, touch up any install nicks on the green cabinetry, and load up all 4 kids' bays!</span></label></li>
         </ul>
     </div>
 
@@ -1323,10 +1433,12 @@
 
 <script>
     (function () {
-        const STORAGE_KEY = 'mudroom_build_checklist_v1';
+        const STORAGE_KEY = 'mudroom_build_checklist_v2';
         const boxes = Array.from(document.querySelectorAll('input[type="checkbox"][data-step]'));
         const fill = document.getElementById('progress-fill');
         const countEl = document.getElementById('progress-count');
+        const stage1El = document.getElementById('stage1-count');
+        const stage2El = document.getElementById('stage2-count');
         const resetBtn = document.getElementById('reset-checklist');
 
         let saved = {};
@@ -1338,10 +1450,17 @@
 
         function updateUI() {
             let done = 0;
+            let s1Done = 0, s1Total = 0;
+            let s2Done = 0, s2Total = 0;
             boxes.forEach((box) => {
                 const li = box.closest('li');
+                const stage = box.dataset.stage;
+                if (stage === '1') s1Total += 1;
+                if (stage === '2') s2Total += 1;
                 if (box.checked) {
                     done += 1;
+                    if (stage === '1') s1Done += 1;
+                    if (stage === '2') s2Done += 1;
                     li && li.classList.add('completed');
                 } else {
                     li && li.classList.remove('completed');
@@ -1351,6 +1470,8 @@
             const pct = total ? Math.round((done / total) * 100) : 0;
             if (fill) fill.style.width = pct + '%';
             if (countEl) countEl.textContent = `${done} / ${total} steps completed (${pct}%)`;
+            if (stage1El) stage1El.textContent = `Stage 1 (Bench): ${s1Done} / ${s1Total}`;
+            if (stage2El) stage2El.textContent = `Stage 2 (Lockers): ${s2Done} / ${s2Total}`;
         }
 
         function saveState() {
