@@ -461,6 +461,49 @@
             margin: 0;
         }
 
+        .shop-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px 10px;
+            margin-top: 6px;
+            font-size: 0.77rem;
+            color: #5d6860;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .shop-price {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .shop-stock {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .shop-stock::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #2f7a44;
+            flex-shrink: 0;
+        }
+
+        .shop-stock.ship::before {
+            background-color: #c27824;
+        }
+
+        .shop-aisle {
+            color: #6b766e;
+        }
+
+        .shop-meta-sep {
+            color: #c8cec9;
+        }
+
         .bin-spec-grid {
             display: flex;
             flex-direction: column;
@@ -1257,39 +1300,54 @@
     </div>
 
     <h2>3. Material &amp; Shopping List (Split Across 3 Stages)</h2>
-    <p>You <strong>do not</strong> need to buy everything up front—each stage has its own self-contained shopping list so you only buy materials when you're ready to build that piece.</p>
+    <p>You <strong>do not</strong> need to buy everything up front—each stage has its own self-contained shopping list so you only buy materials when you're ready to build that piece. All SKUs, prices, and aisle locations below are verified for <a href="https://www.homedepot.com/l/Louisville/CO/Louisville/80027/1506" target="_blank" rel="noopener noreferrer"><strong>Home Depot Louisville #1506</strong></a> (1200 W Dillon Rd, 80027)—everything is stocked in-store except the economical 4-ft butcher block (ship-to-store, with an in-stock 8-ft option linked right beside it).</p>
 
     <div class="alert alert-important">
-        <div class="alert-title">⚠️ Stage 1 Acclimation Required</div>
-        Before cutting or building Stage 1, let both butcher block slabs acclimate inside your house for at least 48 hours to prevent warping or checking once cut.
+        <div class="alert-title">⚠️ Stage 1 Order &amp; Acclimation Lead Time</div>
+        Order the 4-ft birch butcher block ship-to-store (~5–7 days) if saving $125 over a second in-stock 8-ft slab, then let both unwrapped slabs acclimate indoors for at least 48 hours before cutting.
     </div>
 
     <div class="step-section">
         <div class="step-header">
             <div class="step-title">Stage 1 Shopping List — U-Shaped Bench</div>
             <div class="step-badges">
-                <span class="badge badge-time">Est. ~$664</span>
+                <span class="badge badge-time">Est. ~$757</span>
             </div>
         </div>
         <div class="shop-list">
             <div class="shop-row">
                 <span class="shop-qty">1×</span>
                 <div class="shop-info">
-                    <div class="shop-name">96" × 25" Unfinished Birch Butcher Block (1.5" thick)</div>
-                    <p class="shop-desc">Ripped to <code>18.5"</code> depth, cut into <code>47.25"</code> (North bench, flush with window trim) and <code>44.75"</code> (South locker bench). <em>(47.25" + 44.75" = 92.0", leaving ~4.0" margin for kerf &amp; squaring ends.)</em></p>
+                    <div class="shop-name">Hampton Bay 8-ft × 25" Unfinished Birch Butcher Block (1.5" thick, Square Edge)</div>
+                    <p class="shop-desc">Ripped to <code>18.5"</code> depth, cut into <code>47.25"</code> (North bench, flush with window trim) and <code>44.75"</code> (South locker bench). <em>(98" nominal slab leaves ~6" margin for kerf &amp; squaring; lightly ease the front edge with 220-grit before poly.)</em></p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$274.00</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 12, Bay 007</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
-                    <a class="hd-link" href="https://www.homedepot.com/p/HARDWOOD-REFLECTIONS-8-ft-L-x-25-in-D-Unfinished-Birch-Butcher-Block-Countertop-with-Eased-Edge-BBCT1502598/300688697" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/Hampton-Bay-8-ft-L-x-25-in-D-Unfinished-Birch-Solid-Wood-Butcher-Block-Countertop-with-Square-Edge-1003076453/319218744" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
                 </div>
             </div>
             <div class="shop-row">
                 <span class="shop-qty">1×</span>
                 <div class="shop-info">
-                    <div class="shop-name">48" × 25" Unfinished Birch Butcher Block (1.5" thick)</div>
-                    <p class="shop-desc">Ripped to <code>18.5"</code> depth, trimmed to <code>34.0"</code> (East bench) to bridge cleanly between the North and South benchtop overhangs.</p>
+                    <div class="shop-name">4-ft × 25" Unfinished Birch Butcher Block (1.5" thick) — <em>or 2nd in-stock 8-ft slab</em></div>
+                    <p class="shop-desc">Ripped to <code>18.5"</code> depth, trimmed to <code>34.0"</code> (East bench) to bridge cleanly between the North and South overhangs. <em>(#1506 only stocks 8-ft birch on the floor—order the 4-ft slab ship-to-store to save $125, or grab a 2nd 8-ft Hampton Bay slab same-day for an exact square-edge match.)</em></p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$149.00 (4-ft) / $274.00 (8-ft)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock ship">4-ft: Ship to store</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">8-ft: Aisle 12, Bay 007</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
-                    <a class="hd-link" href="https://www.homedepot.com/p/HARDWOOD-REFLECTIONS-4-ft-L-x-25-in-D-Unfinished-Birch-Solid-Wood-Butcher-Block-Countertop-with-Eased-Edge-BBCT1502550/300688696" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/HARDWOOD-REFLECTIONS-4-ft-L-x-25-in-D-Unfinished-Birch-Solid-Wood-Butcher-Block-Countertop-with-Eased-Edge-BBCT1502550/300688696" target="_blank" rel="noopener noreferrer">4-ft (Ship) <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/Hampton-Bay-8-ft-L-x-25-in-D-Unfinished-Birch-Solid-Wood-Butcher-Block-Countertop-with-Square-Edge-1003076453/319218744" target="_blank" rel="noopener noreferrer">8-ft In-Stock <span class="ext-arrow">↗</span></a>
                 </div>
             </div>
             <div class="shop-row">
@@ -1297,6 +1355,13 @@
                 <div class="shop-info">
                     <div class="shop-name">3/4" Veneer-Core Birch Plywood (4×8 sheets)</div>
                     <p class="shop-desc">For the North, East, and South lower carcasses. <em>(Uses ~1.1 sheets; save the remaining ~0.9 sheet for Stage 2—or buy 1 full sheet + a 2×4 handy panel for zero leftovers.)</em></p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$75.73 ea. ($151.46)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">SKU 165921 · Sheet Goods</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/Columbia-Forest-Products-3-4-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-165921/100077837" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1307,6 +1372,13 @@
                 <div class="shop-info">
                     <div class="shop-name">2×4×8 Kiln-Dried Prime Studs</div>
                     <p class="shop-desc">For the three recessed <code>3.5"</code>-tall toe-kick platforms.</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$3.98 ea. ($23.88)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 23, Bay EC1</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/2-in-x-4-in-x-8-ft-Prime-Stud-058449/312528776" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1316,7 +1388,14 @@
                 <span class="shop-qty">2×</span>
                 <div class="shop-info">
                     <div class="shop-name">8-ft Primed 1×4 MDF Trim Boards</div>
-                    <p class="shop-desc"><em>Craftsman baseboard wrap</em>—a standard 1×4 is literally <code>3.5"</code> tall and covers the exposed 2×4 toe-kick framing (~12 linear feet needed; trim/molding aisle).</p>
+                    <p class="shop-desc"><em>Craftsman baseboard wrap</em>—a standard 1×4 is literally <code>3.5"</code> tall and covers the exposed 2×4 toe-kick framing (~12 linear feet needed).</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$8.32 ea. ($16.64)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 31, Bay 001</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/1-in-x-4-in-x-8-ft-Primed-MDF-Board-Common-11-16-in-x-3-1-2-in-x-8-ft-PE2EHD17x3-5x97/305126558" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1325,11 +1404,18 @@
             <div class="shop-row">
                 <span class="shop-qty">2×</span>
                 <div class="shop-info">
-                    <div class="shop-name">8-ft Solid Wood Trim Strips (<code>1/4" × 3/4"</code>) — <em>or 1 roll 25-ft iron-on birch edge tape</em></div>
-                    <p class="shop-desc">Hides raw striped plywood front edges so painted dividers look like solid wood (~16 linear feet needed; trim aisle).</p>
+                    <div class="shop-name">8-ft Paintable Trim Strips (<code>1/4" × 3/4"</code>) — <em>or 1 roll 25-ft iron-on birch edge tape</em></div>
+                    <p class="shop-desc">Hides raw striped plywood front edges so painted dividers look like solid wood (~16 linear feet needed).</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$5.28 ea. ($10.56) / $9.48 tape</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">Both in stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Trim SKU 922171 · Tape Aisle 31, Bay 018</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
-                    <a class="hd-link" href="https://www.homedepot.com/p/HOUSE-OF-FARA-1-4-in-x-3-4-in-x-8-ft-WM142-Oak-Wood-Screen-Moulding-9559/203116459" target="_blank" rel="noopener noreferrer">Wood Trim <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/Royal-Mouldings-6578-1-4-in-x-3-4-in-x-96-in-Finished-PVC-Composite-White-Screen-Moulding-1-Piece-8-Total-Linear-Feet-6064451/202089998" target="_blank" rel="noopener noreferrer">Trim Strips <span class="ext-arrow">↗</span></a>
                     <a class="hd-link" href="https://www.homedepot.com/p/EDGEMATE-13-16-in-x-25-ft-Birch-Edge-Tape-657608/202843396" target="_blank" rel="noopener noreferrer">Edge Tape <span class="ext-arrow">↗</span></a>
                 </div>
             </div>
@@ -1338,6 +1424,13 @@
                 <div class="shop-info">
                     <div class="shop-name">1-1/2" Zinc-Plated Corner Braces (20-Pack)</div>
                     <p class="shop-desc">Fastens the solid butcher block from underneath (use 12–16 braces). Drill/file the front screw hole slightly oversized or pair with a <code>1/4"</code> washer so seasonal front-to-back wood movement won't split the slab.</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$15.47</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 20, Bay 013</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/Everbilt-20-Pack-1-1-2-in-Zinc-Plated-Corner-Brace-Value-Pack-24477/327600917" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1346,18 +1439,32 @@
             <div class="shop-row">
                 <span class="shop-qty">1×</span>
                 <div class="shop-info">
-                    <div class="shop-name">Black Dome Floor-Mounted Doorstop</div>
-                    <p class="shop-desc">Screws into the hardwood floor ~<code>28"–32"</code> from the North entry door hinge so the heavy door stops cleanly at ~<code>95°–100°</code> with zero hinge stress (fasteners included).</p>
+                    <div class="shop-name">Everbilt Matte Black Round Floor Doorstop</div>
+                    <p class="shop-desc">Screws into the hardwood floor ~<code>28"–32"</code> from the North entry door hinge so the heavy door stops cleanly at ~<code>95°–100°</code> with zero hinge stress (rubber bumper + fastener included).</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$8.37</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">SKU 1005659056 · Door Hardware</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
-                    <a class="hd-link" href="https://www.homedepot.com/p/Taco-Black-High-Dome-Floor-Mounted-Door-Stop-GH-DS438-BLK/333557410" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/Everbilt-Matte-Black-Round-Floor-Door-Stop-28117/314151899" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
                 </div>
             </div>
             <div class="shop-row">
                 <span class="shop-qty">1 qt</span>
                 <div class="shop-info">
                     <div class="shop-name">Zinsser B-I-N Shellac-Based Primer</div>
-                    <p class="shop-desc">Seals birch plywood and trim cleanly before painting (paint aisle).</p>
+                    <p class="shop-desc">Seals birch plywood and trim cleanly before painting.</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$32.98</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 07, Bay 015</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/Zinsser-1-qt-White-B-I-N-Shellac-Based-Interior-Primer-and-Sealer-00904/100398380" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1368,6 +1475,13 @@
                 <div class="shop-info">
                     <div class="shop-name">BEHR Urethane Alkyd Satin Enamel — Deep Base (<code>#152c16</code>)</div>
                     <p class="shop-desc">Have the paint desk tint Deep Base to dark forest green. Covers both Stage 1 &amp; Stage 2 with zero tint drift. <em>(If buying 1 quart for Stage 1 only, snap a photo of the tint formula sticker for Stage 2.)</em></p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$47.98</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 09, Bay 009</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/BEHR-1-gal-Deep-Base-Urethane-Alkyd-Satin-Enamel-Interior-Exterior-Paint-793001/300787723" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1378,6 +1492,13 @@
                 <div class="shop-info">
                     <div class="shop-name">Varathane Clear Satin Polyurethane (+ optional honey stain)</div>
                     <p class="shop-desc">For 4 protective coats on both top and bottom faces of all three butcher block slabs (water-based stays crystal-clear; oil-based adds warm honey-amber depth).</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$26.98 (Water) / $18.98 (Oil)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">Both in stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 07, Bay 005</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/Varathane-1-qt-Clear-Satin-Water-Based-Interior-Shellac-Lacquer-Polyurethane-200241H/100169146" target="_blank" rel="noopener noreferrer">Water-Based <span class="ext-arrow">↗</span></a>
@@ -1387,11 +1508,18 @@
             <div class="shop-row">
                 <span class="shop-qty shop-qty-opt">Opt.</span>
                 <div class="shop-info">
-                    <div class="shop-name">Milescraft Joint Mate Self-Centering Dowel Jig</div>
-                    <p class="shop-desc">Only needed if you want concealed dowel joinery; <strong>skip</strong> if you already have a pocket-hole jig or prefer glue + hidden screws from the wall/bottom sides.</p>
+                    <div class="shop-name">Kreg Self-Centering Drilling Guide</div>
+                    <p class="shop-desc">Self-centers on <code>1/2"</code> &amp; <code>3/4"</code> stock with hardened steel bushings—only needed if you want concealed dowel joinery; <strong>skip</strong> if you already have a pocket-hole jig or prefer glue + hidden screws.</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$11.97</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">SKU 1007481531 · Tool Corral</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
-                    <a class="hd-link" href="https://www.homedepot.com/p/Milescraft-Joint-Mate-Self-Centering-Dowel-Jig-Corner-Edge-and-Surface-Joints-1-4-in-5-16-in-3-8-in-Hardened-Steel-Bushings-1332/320065879" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/Kreg-Drilling-Guide-KDG-6000/319433043" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
                 </div>
             </div>
         </div>
@@ -1402,7 +1530,7 @@
             <div class="step-title">Stage 2 Shopping List — 4-Bay Upper Lockers &amp; Bronze Hooks</div>
             <div class="step-badges">
                 <span class="badge badge-wait">Buy when ready for Stage 2</span>
-                <span class="badge badge-time">Est. ~$171</span>
+                <span class="badge badge-time">Est. ~$177</span>
             </div>
         </div>
         <div class="shop-list">
@@ -1411,6 +1539,13 @@
                 <div class="shop-info">
                     <div class="shop-name">3/4" Veneer-Core Birch Plywood (4×8 sheet)</div>
                     <p class="shop-desc">Combines with your saved Stage 1 offcut for the 5 locker uprights (<code>72" H</code>), roof, upper cubby shelf, 8 arched valances, and top/bottom cleats. <em>(Buy 2 sheets if you didn't save Stage 1 offcuts.)</em></p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$75.73</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">SKU 165921 · Sheet Goods</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/Columbia-Forest-Products-3-4-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-165921/100077837" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1421,6 +1556,13 @@
                 <div class="shop-info">
                     <div class="shop-name">1/4" White MDF Beadboard Wainscot Panel (4×8 sheet)</div>
                     <p class="shop-desc">Cut to <code>44.75" W × 72.0" H</code>—starts cleanly right on top of the finished South benchtop, with a rectangular access cutout in Bay 1 for the electrical box.</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$29.98</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle BW, Bay 030</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/1-4-in-x-48-in-x-96-in-MDF-Wainscot-Panel-130930/204680023" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1429,22 +1571,36 @@
             <div class="shop-row">
                 <span class="shop-qty">5×</span>
                 <div class="shop-info">
-                    <div class="shop-name">8-ft Solid Wood Trim Strips (<code>1/4" × 3/4"</code>) — <em>or 2 rolls 25-ft iron-on birch edge tape</em></div>
+                    <div class="shop-name">8-ft Paintable Trim Strips (<code>1/4" × 3/4"</code>) — <em>or 2 rolls 25-ft iron-on birch edge tape</em></div>
                     <p class="shop-desc">Covers the front plywood edges of the 5 tall uprights, roof, cubby shelf, and arched valances (~38 linear feet total).</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$5.28 ea. ($26.40) / $18.96 tape</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">Both in stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Trim SKU 922171 · Tape Aisle 31, Bay 018</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
-                    <a class="hd-link" href="https://www.homedepot.com/p/HOUSE-OF-FARA-1-4-in-x-3-4-in-x-8-ft-WM142-Oak-Wood-Screen-Moulding-9559/203116459" target="_blank" rel="noopener noreferrer">Wood Trim <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/Royal-Mouldings-6578-1-4-in-x-3-4-in-x-96-in-Finished-PVC-Composite-White-Screen-Moulding-1-Piece-8-Total-Linear-Feet-6064451/202089998" target="_blank" rel="noopener noreferrer">Trim Strips <span class="ext-arrow">↗</span></a>
                     <a class="hd-link" href="https://www.homedepot.com/p/EDGEMATE-13-16-in-x-25-ft-Birch-Edge-Tape-657608/202843396" target="_blank" rel="noopener noreferrer">Edge Tape <span class="ext-arrow">↗</span></a>
                 </div>
             </div>
             <div class="shop-row">
                 <span class="shop-qty">8×</span>
                 <div class="shop-info">
-                    <div class="shop-name">Oil-Rubbed Bronze Heavy-Duty Wall-Mount Coat Hooks</div>
-                    <p class="shop-desc">Mounted 2 per bay at staggered heights/depths (<code>57.5"</code> left / <code>54.5"</code> right; hardware aisle).</p>
+                    <div class="shop-name">Everbilt Oil-Rubbed Bronze Double Coat Hooks</div>
+                    <p class="shop-desc">Double-prong J-hooks rated up to 90 lbs (screws included), mounted 2 per bay at staggered heights (<code>57.5"</code> left / <code>54.5"</code> right).</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$3.98 ea. ($31.84)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 20, Bay 013</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
-                    <a class="hd-link" href="https://www.homedepot.com/p/Onward-3-3-8-in-86-mm-Oil-Rubbed-Bronze-Heavy-Duty-Wall-Mount-Coat-Hook-235ORBV/202200798" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
+                    <a class="hd-link" href="https://www.homedepot.com/p/Everbilt-J-Hook-Robe-Towel-Hook-Double-Hook-in-Oil-Rubbed-Bronze-33656/327599716" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
                 </div>
             </div>
             <div class="shop-row">
@@ -1452,6 +1608,13 @@
                 <div class="shop-info">
                     <div class="shop-name">GRK #8 × 3-1/8" Washer-Head Cabinet Screws (50-Pack)</div>
                     <p class="shop-desc">Anchors the top (<code>3"</code>) and bottom (<code>2"</code>) plywood cleats straight into South wall studs. <em>(Reuses leftover primer &amp; forest green paint from Stage 1.)</em></p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$12.58</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 21, Bay 011</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/GRK-Fasteners-8-x-3-1-8-in-Star-Drive-Low-Profile-Washer-Head-Cabinet-Wood-Screw-50-per-Pack-114083/203556498" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1465,7 +1628,7 @@
             <div class="step-title">Stage 3 Shopping List — All 15 Custom Storage Bins</div>
             <div class="step-badges">
                 <span class="badge badge-wait">Buy when ready for Stage 3</span>
-                <span class="badge badge-time">Est. ~$165</span>
+                <span class="badge badge-time">Est. ~$237</span>
             </div>
         </div>
         <div class="shop-list">
@@ -1481,6 +1644,13 @@
                         <div class="bin-spec-item"><strong>2× North Bench Bins</strong> <code>12.5" W × 17" D × 10" H</code></div>
                         <div class="bin-spec-item"><strong>3× East Bench Bins</strong> <code>9.5" W × 17" D × 10" H</code></div>
                     </div>
+                    <div class="shop-meta">
+                        <span class="shop-price">$60.58 ea. ($181.74)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">SKU 833185 · Sheet Goods</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/Columbia-Forest-Products-1-2-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-833185/100020218" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1491,6 +1661,13 @@
                 <div class="shop-info">
                     <div class="shop-name">BEHR Urethane Alkyd Satin Enamel — Deep Base (Dark Charcoal)</div>
                     <p class="shop-desc">Have the paint desk tint Deep Base to dark charcoal—or skip paint and seal with leftover clear satin polyurethane for warm birch contrast.</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$23.98</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 09, Bay 011</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/BEHR-1-qt-Deep-Base-Urethane-Alkyd-Satin-Enamel-Interior-Exterior-Paint-793004/300787750" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1501,6 +1678,13 @@
                 <div class="shop-info">
                     <div class="shop-name">1" 18-Gauge Brad Nails (1000-Pack) + Titebond II Wood Glue (16 oz)</div>
                     <p class="shop-desc">For fast, square rabbet or butt-joint bin assembly.</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$10.48 + $8.98 ($19.46)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">Both in stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Nails Aisle 18, Bay 017 · Glue Aisle 07, Bay 016</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/1-in-x-18-Gauge-Electrogalvanized-Brad-Nails-1000-per-Box-GRF181M/320715706" target="_blank" rel="noopener noreferrer">Brad Nails <span class="ext-arrow">↗</span></a>
@@ -1512,6 +1696,13 @@
                 <div class="shop-info">
                     <div class="shop-name">1" Round Self-Adhesive Felt Pads (96-Pack)</div>
                     <p class="shop-desc">4 pads under every bin (60 pads total) so they glide smoothly without scuffing painted shelves.</p>
+                    <div class="shop-meta">
+                        <span class="shop-price">$11.98</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-stock">In stock (#1506)</span>
+                        <span class="shop-meta-sep">·</span>
+                        <span class="shop-aisle">Aisle 40, Bay SC1</span>
+                    </div>
                 </div>
                 <div class="shop-actions">
                     <a class="hd-link" href="https://www.homedepot.com/p/Everbilt-1-in-Beige-Round-Felt-Heavy-Duty-Self-Adhesive-Furniture-Pads-96-Pack-49882/203661109" target="_blank" rel="noopener noreferrer">Home Depot <span class="ext-arrow">↗</span></a>
@@ -1534,7 +1725,7 @@
         </thead>
         <tbody>
             <tr class="stage-divider-row">
-                <td colspan="4">Stage 1: U-Shaped Bench (~1–2 Weekends &bull; 12–16 hrs &bull; ~$664) — Instant seating &amp; open shoe cubbies</td>
+                <td colspan="4">Stage 1: U-Shaped Bench (~1–2 Weekends &bull; 12–16 hrs &bull; ~$757) — Instant seating &amp; open shoe cubbies</td>
             </tr>
             <tr>
                 <td><strong>Stage 1 Prep</strong><br><small>2+ days prior</small></td>
@@ -1555,7 +1746,7 @@
                 <td>Paint cures while using open cubbies</td>
             </tr>
             <tr class="stage-divider-row">
-                <td colspan="4">Stage 2: 4-Bay Upper Lockers &amp; Hooks (~1–2 Weekends &bull; 11–15 hrs &bull; ~$171) — Drops onto South benchtop</td>
+                <td colspan="4">Stage 2: 4-Bay Upper Lockers &amp; Hooks (~1–2 Weekends &bull; 11–15 hrs &bull; ~$177) — Drops onto South benchtop</td>
             </tr>
             <tr>
                 <td><strong>Weekend 3</strong></td>
@@ -1570,7 +1761,7 @@
                 <td>Paint cures before adding bins</td>
             </tr>
             <tr class="stage-divider-row">
-                <td colspan="4">Stage 3: All 15 Custom Storage Bins (~1 Weekend &bull; 8–12 hrs &bull; ~$165) — Single shop batch run</td>
+                <td colspan="4">Stage 3: All 15 Custom Storage Bins (~1 Weekend &bull; 8–12 hrs &bull; ~$237) — Single shop batch run</td>
             </tr>
             <tr>
                 <td><strong>Weekend 5</strong></td>
@@ -1611,7 +1802,7 @@
             <div class="stage-banner-title">Stage 1 — U-Shaped Bench</div>
             <p class="stage-banner-sub">Clears the floor, installs all three honey butcher block benches with open under-bench cubbies, and keeps your existing wall coat hooks usable until Stage 2.</p>
         </div>
-        <span class="stage-banner-tag">12–16 hrs &bull; 1–2 Weekends &bull; ~$664</span>
+        <span class="stage-banner-tag">12–16 hrs &bull; 1–2 Weekends &bull; ~$757</span>
     </div>
 
     <div class="alert alert-tip">
@@ -1633,7 +1824,7 @@
         </div>
         <ul class="checklist">
             <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-1"><span class="step-text"><strong>Clear mudroom floor &amp; locate wall studs:</strong> Remove floor clutter and Ram Board protection (leave the existing South-wall coat hooks up for now!). Find and mark every wall stud center along the North, East, and South walls with painter's tape—and snap a quick reference photo for Stage 2.</span></label></li>
-            <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-2"><span class="step-text"><strong>Pick up Stage 1 materials &amp; acclimate butcher block (48 hrs):</strong> Grab only the <strong>Stage 1 Shopping List</strong> (~$664). Unwrap both unfinished birch/maple slabs (<code>96" × 25"</code> and <code>48" × 25"</code>) and rest them flat on stickers indoors for at least 48 hours before cutting.</span></label></li>
+            <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-2"><span class="step-text"><strong>Pick up Stage 1 materials &amp; acclimate butcher block (48 hrs):</strong> Grab only the <strong>Stage 1 Shopping List</strong> (~$757). Unwrap both unfinished birch/maple slabs (<code>96" × 25"</code> and <code>48" × 25"</code>) and rest them flat on stickers indoors for at least 48 hours before cutting.</span></label></li>
             <li><label><input type="checkbox" data-stage="1" data-step="s1-prep-3"><span class="step-text"><strong>Verify real-world room dimensions &amp; floor high-spot:</strong> Confirm East wall span (<code>71"</code>), North window/door trim (<code>47.25"</code> / <code>49.25"</code>), South door trim (<code>46.25"</code>), and map floor slope with a 4-ft level so shimming the toe-kick frames is fast and exact.</span></label></li>
         </ul>
     </div>
@@ -1676,7 +1867,7 @@
             <div class="stage-banner-title">Stage 2 — 4-Bay Upper Lockers &amp; Bronze Hooks</div>
             <p class="stage-banner-sub">Buy Stage 2 materials when ready, build and pre-finish flat in the shop, then set straight onto the finished South benchtop.</p>
         </div>
-        <span class="stage-banner-tag">11–15 hrs &bull; 1–2 Weekends &bull; ~$171</span>
+        <span class="stage-banner-tag">11–15 hrs &bull; 1–2 Weekends &bull; ~$177</span>
     </div>
 
     <div class="step-section">
@@ -1688,7 +1879,7 @@
             </div>
         </div>
         <ul class="checklist">
-            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-0"><span class="step-text"><strong>Pick up Stage 2 materials (~$171):</strong> Grab the <strong>Stage 2 Shopping List</strong> (1 sheet 3/4" ply, 1 sheet 1/4" beadboard, remaining birch edge trim, 8 bronze double hooks, and 3"–3-1/2" GRK cabinet screws) and pull out your saved Stage 1 offcut and forest green paint.</span></label></li>
+            <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-0"><span class="step-text"><strong>Pick up Stage 2 materials (~$177):</strong> Grab the <strong>Stage 2 Shopping List</strong> (1 sheet 3/4" ply, 1 sheet 1/4" beadboard, remaining birch edge trim, 8 bronze double hooks, and 3"–3-1/2" GRK cabinet screws) and pull out your saved Stage 1 offcut and forest green paint.</span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-1"><span class="step-text"><strong>Rip 3/4" birch plywood for the 4-bay upper lockers:</strong> Rip 5 vertical uprights (<code>72.0" H × 17.75" D</code>), roof panel, and upper cubby divider shelf (<code>44.75" W</code> overall, <code>10.25"</code> interior bay widths).</span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-2"><span class="step-text"><strong>Cut 72" beadboard backing, Bay 1 electrical cutout &amp; cleats:</strong> Cut the <code>1/4"</code> beadboard panel to <code>44.75" W × 72.0" H</code> (starts cleanly right on top of the South benchtop). Measure and jigsaw a neat rectangular access cutout in <strong>Bay 1</strong> (<code>~39.5"–42.5"</code> from East corner) so the South wall blank electrical box stays code-accessible. Cut the <code>3"</code> top cleat and <code>2"</code> bottom cleat from 3/4" plywood.</span></label></li>
             <li><label><input type="checkbox" data-stage="2" data-step="s2-w3-3"><span class="step-text"><strong>Route 8 soft arched valances:</strong> Make one clean MDF/plywood master arch template (<code>10.25" W</code>) and flush-trim route 4 upper cubby valances (<code>3.5" H</code>, <code>2.25"</code> drop) and 4 main bay valances (<code>4.0" H</code>, <code>2.5"</code> drop) for crisp, identical arches.</span></label></li>
@@ -1718,7 +1909,7 @@
             <div class="stage-banner-title">Stage 3 — All 15 Custom Storage Bins</div>
             <p class="stage-banner-sub">One dedicated shop batch run once the cabinetry paint has cured—or build only the bins you want after living with the space.</p>
         </div>
-        <span class="stage-banner-tag">8–12 hrs &bull; 1 Weekend &bull; ~$165</span>
+        <span class="stage-banner-tag">8–12 hrs &bull; 1 Weekend &bull; ~$237</span>
     </div>
 
     <div class="step-section">
@@ -1730,7 +1921,7 @@
             </div>
         </div>
         <ul class="checklist">
-            <li><label><input type="checkbox" data-stage="3" data-step="s3-w5-1"><span class="step-text"><strong>Pick up Stage 3 materials (~$165):</strong> Grab 3 sheets of <code>1/2"</code> veneer-core birch plywood, charcoal paint (or clear satin poly), 1" brad nails, wood glue, and thin self-adhesive felt glide pads.</span></label></li>
+            <li><label><input type="checkbox" data-stage="3" data-step="s3-w5-1"><span class="step-text"><strong>Pick up Stage 3 materials (~$237):</strong> Grab 3 sheets of <code>1/2"</code> veneer-core birch plywood, charcoal paint (or clear satin poly), 1" brad nails, wood glue, and thin self-adhesive felt glide pads.</span></label></li>
             <li><label><input type="checkbox" data-stage="3" data-step="s3-w5-2"><span class="step-text"><strong>Batch-cut all 15 bins from 1/2" birch plywood:</strong> Cut panels for 4 Top cubby bins (<code>9.25"×17"×10"</code>), 4 Seat bins (<code>9.25"×17"×8"</code>), 2 Lower Locker bins (<code>11.0"×17"×10"</code>), 2 North bins (<code>12.5"×17"×10"</code>), and 3 East bins (<code>9.5"×17"×10"</code>).</span></label></li>
             <li><label><input type="checkbox" data-stage="3" data-step="s3-w5-3"><span class="step-text"><strong>Route finger-pull cutouts &amp; assemble all 15 boxes:</strong> Make one master router template for the centered <code>3" × 1.25"</code> front finger-pull slots (saves hours over jigsawing), flush-trim all 15 fronts, then glue and 1" brad-nail every box square.</span></label></li>
             <li><label><input type="checkbox" data-stage="3" data-step="s3-w5-4"><span class="step-text"><strong>Sand, prime &amp; paint dark charcoal (or clear-coat):</strong> Sand all edges smooth (220-grit), prime, and apply 2 thin coats of dark charcoal cabinet paint (or 2–3 coats clear polyurethane for warm birch contrast).</span></label></li>
@@ -1774,7 +1965,7 @@
     </div>
 
     <h2>6. Estimated Cost Breakdown (Split Across 3 Stages)</h2>
-    <p>Estimated materials budget based on standard Home Depot pricing, split so you only pay for each stage as you build it:</p>
+    <p>Materials budget based on verified <strong>Home Depot Louisville #1506</strong> pricing (before tax), split so you only pay for each stage as you build it:</p>
 
     <table>
         <thead>
@@ -1791,131 +1982,131 @@
                 <td colspan="5">Stage 1: U-Shaped Bench</td>
             </tr>
             <tr>
-                <td><strong>Butcher Block</strong></td>
-                <td>96" × 25" Unfinished Birch slab (North &amp; South tops)</td>
+                <td><strong>Butcher Block (8-ft)</strong></td>
+                <td>Hampton Bay 8-ft × 25" Unfinished Birch slab (North &amp; South tops — in stock #1506)</td>
                 <td>1</td>
-                <td>$199.00</td>
-                <td>$199.00</td>
+                <td>$274.00</td>
+                <td>$274.00</td>
             </tr>
             <tr>
-                <td><strong>Butcher Block</strong></td>
-                <td>48" × 25" Unfinished Birch slab (East top)</td>
+                <td><strong>Butcher Block (4-ft)</strong></td>
+                <td>Hardwood Reflections 4-ft × 25" Unfinished Birch slab (East top — ship-to-store; +$125 for 2nd in-stock 8-ft slab)</td>
                 <td>1</td>
-                <td>$119.00</td>
-                <td>$119.00</td>
+                <td>$149.00</td>
+                <td>$149.00</td>
             </tr>
             <tr>
                 <td><strong>Plywood (Carcass)</strong></td>
-                <td>3/4" Veneer-Core Birch Plywood (4×8) <em>(save ~0.9 sheet offcut for Stage 2)</em></td>
+                <td>3/4" PureBond Birch Plywood (4×8) <em>(save ~0.9 sheet offcut for Stage 2)</em></td>
                 <td>2</td>
-                <td>$75.00</td>
-                <td>$150.00</td>
+                <td>$75.73</td>
+                <td>$151.46</td>
             </tr>
             <tr>
                 <td><strong>Lumber (Platform)</strong></td>
-                <td>2x4×8 framing lumber (toe-kick frames)</td>
+                <td>2×4×8 Kiln-Dried Prime Studs (toe-kick frames)</td>
                 <td>6</td>
-                <td>$4.00</td>
-                <td>$24.00</td>
+                <td>$3.98</td>
+                <td>$23.88</td>
             </tr>
             <tr>
-                <td><strong>Trim</strong></td>
-                <td>Solid Birch edge trim strips (bench fronts)</td>
-                <td>-</td>
-                <td>-</td>
-                <td>$15.00</td>
+                <td><strong>Baseboard &amp; Edge Trim</strong></td>
+                <td>2× Primed 1×4 MDF ($16.64) + 2× 8-ft 1/4"×3/4" trim strips ($10.56; or 1 roll birch tape $9.48)</td>
+                <td>—</td>
+                <td>—</td>
+                <td>$27.20</td>
             </tr>
             <tr>
-                <td><strong>Hardware (Jigs)</strong></td>
-                <td>Milescraft JointMate + dowels + pins (optional)</td>
-                <td>-</td>
-                <td>-</td>
-                <td>$25.00</td>
-            </tr>
-            <tr>
-                <td><strong>Fasteners &amp; Stop</strong></td>
-                <td>Pocket screws, expansion brackets &amp; floor-mounted dome doorstop</td>
-                <td>-</td>
-                <td>-</td>
-                <td>$20.00</td>
+                <td><strong>Hardware &amp; Doorstop</strong></td>
+                <td>Everbilt 20-pk 1-1/2" corner braces ($15.47) + Everbilt matte black floor doorstop ($8.37)</td>
+                <td>—</td>
+                <td>—</td>
+                <td>$23.84</td>
             </tr>
             <tr>
                 <td><strong>Finishes</strong></td>
-                <td>Dark forest green cabinet enamel (1 gal covers Stages 1 &amp; 2), shellac primer, stain &amp; poly</td>
-                <td>-</td>
-                <td>-</td>
-                <td>$112.00</td>
+                <td>Zinsser B-I-N primer ($32.98), BEHR 1-gal Urethane Alkyd Deep Base ($47.98, covers Stages 1 &amp; 2), Varathane 1-qt satin poly ($26.98 water / $18.98 oil)</td>
+                <td>—</td>
+                <td>—</td>
+                <td>$107.94</td>
             </tr>
             <tr class="total-row">
-                <td colspan="4"><strong>Stage 1 Subtotal (U-Shaped Bench)</strong></td>
-                <td><strong>$664.00</strong></td>
+                <td colspan="4"><strong>Stage 1 Subtotal (U-Shaped Bench)</strong> <em>— optional Kreg drilling guide +$11.97</em></td>
+                <td><strong>$757.32</strong></td>
             </tr>
             <tr class="stage-divider-row">
                 <td colspan="5">Stage 2: 4-Bay Upper Lockers &amp; Bronze Hooks (Buy Later)</td>
             </tr>
             <tr>
                 <td><strong>Plywood (Carcass)</strong></td>
-                <td>3/4" Veneer-Core Birch Plywood (4×8) <em>(plus saved Stage 1 offcut)</em></td>
+                <td>3/4" PureBond Birch Plywood (4×8) <em>(plus saved Stage 1 offcut)</em></td>
                 <td>1</td>
-                <td>$75.00</td>
-                <td>$75.00</td>
+                <td>$75.73</td>
+                <td>$75.73</td>
             </tr>
             <tr>
-                <td><strong>Plywood (Backing)</strong></td>
-                <td>1/4" Beadboard panel (4×8, cut to 44.75" × 72")</td>
+                <td><strong>Beadboard Backing</strong></td>
+                <td>1/4" White MDF Beadboard Wainscot Panel (4×8, cut to 44.75" × 72")</td>
                 <td>1</td>
-                <td>$35.00</td>
-                <td>$35.00</td>
+                <td>$29.98</td>
+                <td>$29.98</td>
             </tr>
             <tr>
-                <td><strong>Trim</strong></td>
-                <td>Solid Birch edge trim strips (locker uprights &amp; arches)</td>
-                <td>-</td>
-                <td>-</td>
-                <td>$15.00</td>
+                <td><strong>Edge Trim</strong></td>
+                <td>5× 8-ft 1/4"×3/4" trim strips ($26.40; or 2 rolls 25-ft birch edge tape $18.96)</td>
+                <td>5</td>
+                <td>$5.28</td>
+                <td>$26.40</td>
             </tr>
             <tr>
-                <td><strong>Hardware (Hooks)</strong></td>
-                <td>Warm metallic bronze double coat hooks</td>
+                <td><strong>Coat Hooks</strong></td>
+                <td>Everbilt oil-rubbed bronze double coat hooks (90 lb rated)</td>
                 <td>8</td>
-                <td>$4.50</td>
-                <td>$36.00</td>
+                <td>$3.98</td>
+                <td>$31.84</td>
             </tr>
             <tr>
-                <td><strong>Fasteners</strong></td>
-                <td>3"–3-1/2" GRK washer-head cabinet screws (wall cleats)</td>
-                <td>-</td>
-                <td>-</td>
-                <td>$10.00</td>
+                <td><strong>Cabinet Screws</strong></td>
+                <td>GRK #8 × 3-1/8" washer-head cabinet screws (50-pack)</td>
+                <td>1</td>
+                <td>$12.58</td>
+                <td>$12.58</td>
             </tr>
             <tr class="total-row">
                 <td colspan="4"><strong>Stage 2 Subtotal (4-Bay Lockers &amp; Hooks)</strong></td>
-                <td><strong>$171.00</strong></td>
+                <td><strong>$176.53</strong></td>
             </tr>
             <tr class="stage-divider-row">
                 <td colspan="5">Stage 3: All 15 Custom Storage Bins (Buy Later — Optional Batch Run)</td>
             </tr>
             <tr>
                 <td><strong>Plywood (Bins)</strong></td>
-                <td>1/2" Veneer-Core Birch Plywood (4×8) for all 15 custom bins</td>
+                <td>1/2" PureBond Birch Plywood (4×8) for all 15 custom bins</td>
                 <td>3</td>
-                <td>$50.00</td>
-                <td>$150.00</td>
+                <td>$60.58</td>
+                <td>$181.74</td>
             </tr>
             <tr>
-                <td><strong>Finish &amp; Glides</strong></td>
-                <td>Charcoal bin paint (or clear poly), 1" brad nails &amp; felt pads</td>
-                <td>-</td>
-                <td>-</td>
-                <td>$15.00</td>
+                <td><strong>Bin Paint</strong></td>
+                <td>BEHR 1-qt Deep Base Urethane Alkyd Satin Enamel (Dark Charcoal)</td>
+                <td>1</td>
+                <td>$23.98</td>
+                <td>$23.98</td>
+            </tr>
+            <tr>
+                <td><strong>Fasteners &amp; Glides</strong></td>
+                <td>1" 18-ga brad nails 1000-pk ($10.48), Titebond II 16-oz glue ($8.98), Everbilt 96-pk felt pads ($11.98)</td>
+                <td>—</td>
+                <td>—</td>
+                <td>$31.44</td>
             </tr>
             <tr class="total-row">
                 <td colspan="4"><strong>Stage 3 Subtotal (15 Custom Storage Bins)</strong></td>
-                <td><strong>$165.00</strong></td>
+                <td><strong>$237.16</strong></td>
             </tr>
             <tr class="total-row">
-                <td colspan="4"><strong>COMBINED TOTAL (Stages 1 + 2 + 3)</strong></td>
-                <td><strong>$1,000.00</strong></td>
+                <td colspan="4"><strong>COMBINED TOTAL (Stages 1 + 2 + 3, before tax)</strong></td>
+                <td><strong>$1,171.01</strong></td>
             </tr>
         </tbody>
     </table>
